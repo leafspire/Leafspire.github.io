@@ -3,26 +3,34 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Blog | Leafspire</title>
+    <title>Blog | Stories and Updates from Leafspire</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="description" content="The Leafspire blog is coming soon. In the meantime, read our writing and updates on Substack and Medium.">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#1b4332">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#17402c">
 
-    <!-- SEO PLACEHOLDER: replace with the live address of this page (same value as used in index.html), keeping blog.html at the end. -->
+    <!-- SEO PLACEHOLDER: same site URL placeholder as index.html. Replace it there and here. -->
     <link rel="canonical" href="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/blog.html">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Leafspire">
-    <meta property="og:title" content="Blog | Leafspire">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:title" content="Blog | Stories and Updates from Leafspire">
     <meta property="og:description" content="The Leafspire blog is coming soon. In the meantime, read our writing and updates on Substack and Medium.">
     <meta property="og:url" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/blog.html">
+    <meta property="og:image" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/img/carousel-1.png">
+    <meta property="og:image:alt" content="Young leaders from the Leafspire community">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Leafspire">
+    <meta name="twitter:title" content="Blog | Stories and Updates from Leafspire">
+    <meta name="twitter:description" content="The Leafspire blog is coming soon. In the meantime, read our writing and updates on Substack and Medium.">
+    <meta name="twitter:image" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/img/carousel-1.png">
 
     <link rel="shortcut icon" href="img/leafspirelogo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500&display=swap" rel="stylesheet">
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
@@ -33,226 +41,146 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
 
+    <script type="application/ld+json">
+{
+        "@context": "https://schema.org",
+        "@graph": [
+                {
+                        "@type": "CollectionPage",
+                        "@id": "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/blog.html#webpage",
+                        "url": "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/blog.html",
+                        "name": "Blog | Stories and Updates from Leafspire",
+                        "isPartOf": {
+                                "@id": "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/#website"
+                        },
+                        "inLanguage": "en"
+                },
+                {
+                        "@type": "BreadcrumbList",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "name": "Leafspire",
+                                        "item": "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "name": "Blog",
+                                        "item": "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/blog.html"
+                                }
+                        ]
+                }
+        ]
+}
+    </script>
+
+    <script>document.documentElement.classList.add('js');</script>
+
     <style>
-        /* ===== DESIGN TOKENS (same as index.html) ===== */
-        :root {
-            --green-deep:   #1b4332;
-            --green-mid:    #2d6a4f;
-            --green-main:   #40916c;
-            --green-soft:   #52b788;
-            --green-light:  #b7e4c7;
-            --green-pale:   #d8f3dc;
-            --green-mist:   #f0faf3;
-            --white:        #ffffff;
-            --dark:         #0d1b12;
-            --text-body:    #34453a;
-            --text-muted:   #5a6e61;
-            --sun:          #f0b429;
-            --sun-bright:   #ffc94d;
-            --water:        #4f9fb8;
+:root{--forest:#17402c;--forest-deep:#0f2f20;--yellow:#FFEA95;--white:#fff;--ink:#1d2f25;--muted:#475a4f;
+--font-display:'Sharp Grotesk','Plus Jakarta Sans','Inter',sans-serif;--font-body:'Inter','DM Sans',sans-serif;
+--sec:clamp(4.5rem,9vw,8rem);--leaf:clamp(24px,3.6vw,52px);--gut:clamp(1.25rem,5vw,3rem)}
+html{scroll-padding-top:6rem}@media(min-width:992px){html{scroll-padding-top:9rem}}
+*,*::before,*::after{box-sizing:border-box}
+body{font-family:var(--font-body);color:var(--ink);background:#fff;font-size:1.0625rem;line-height:1.65;letter-spacing:-.01em;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+.forest a:focus-visible,.site-footer a:focus-visible,.site-footer input:focus-visible,.site-footer button:focus-visible,.stories a:focus-visible{outline-color:var(--yellow)}
+.skip-link:focus{position:fixed;top:8px;left:8px;z-index:10000;background:#fff;color:var(--forest);padding:.6rem 1rem}
+#spinner{z-index:9999}.spinner-grow.text-primary{color:var(--forest)!important}
+/* type */
+h1,h2,h3{font-family:var(--font-display);font-weight:500;color:inherit;overflow-wrap:break-word;text-wrap:balance;margin:0}
+.cta{display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:600;letter-spacing:-.01em;line-height:1.4;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:rgba(23,64,44,.3);transition:text-decoration-color .25s,color .25s}
+.cta .arr{display:inline-block;transition:transform .25s}
+.cta:hover .arr,.cta:focus-visible .arr{transform:translateX(6px)}
+.cta:hover{color:inherit;text-decoration-color:currentColor}
+.forest .cta{color:#fff;text-decoration-color:var(--yellow)}.forest .cta:hover{color:var(--yellow)}
+/* header (behaviour unchanged) */
+.navbar{background:transparent!important;box-shadow:none;border-bottom:1px solid transparent;padding:.3rem 2rem;-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);transition:background-color .4s ease,border-color .4s ease,box-shadow .4s ease,-webkit-backdrop-filter .4s ease,backdrop-filter .4s ease}
+/* pinned: the template script nudges .fixed-top upward on scroll (it hid the old top bar); keep it locked at the top edge */
+header.fixed-top{position:fixed!important;top:0!important;left:0;right:0;width:100%;transform:none!important;z-index:1030}
+/* scrolled (or mobile menu open): frosted glass */
+header.is-scrolled .navbar,header.menu-open .navbar{background:rgba(255,255,255,.74)!important;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom-color:rgba(23,64,44,.1);box-shadow:0 4px 20px rgba(15,47,32,.05)}
+/* top of page: blend into the hero, so logo and links go light */
+header:not(.is-scrolled):not(.menu-open) .navbar-logo-img{filter:brightness(0) invert(1)}
+header:not(.is-scrolled):not(.menu-open) .nav-link:not(.nav-donate){color:#fff!important}
+header:not(.is-scrolled):not(.menu-open) .navbar-toggler{border-color:rgba(255,255,255,.55)!important}
+header:not(.is-scrolled):not(.menu-open) .navbar-toggler-icon{filter:none}
+.navbar-logo-img,.nav-link,.navbar-toggler-icon{transition:filter .4s ease,color .25s}
+@media(prefers-reduced-motion:reduce){.navbar,.navbar-logo-img{transition:none}}
+.navbar-brand{padding:0}.navbar-logo-img{height:auto;max-height:90px;width:auto;max-width:320px;object-fit:contain;display:block}
+.nav-link{color:var(--forest)!important;font-weight:500;font-size:.95rem;padding:1.5rem .9rem!important;transition:color .25s}
+.nav-link:hover,.nav-link:focus{color:#000!important;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
+.nav-link.nav-donate{background:var(--forest);color:var(--yellow)!important;padding:.6rem 1.6rem!important;margin-left:1rem;border-radius:999px;border:1.5px solid rgba(255,255,255,.6);text-decoration:none}
+.nav-link.nav-donate:hover{background:var(--forest-deep);border-color:rgba(255,255,255,.85)}
+.nav-link.nav-donate:focus,.nav-link.nav-donate:focus-visible{outline:2px solid rgba(255,255,255,.7);outline-offset:2px;text-decoration:none}
+.navbar-toggler{border-color:rgba(23,64,44,.3)!important}.navbar-toggler-icon{filter:invert(1) brightness(.35) sepia(1) hue-rotate(90deg) saturate(1.5)}
+@media(max-width:991.98px){.navbar{padding:.4rem 1rem}.nav-link{padding:.6rem 1rem!important}.nav-link.nav-donate{display:inline-block;margin:.5rem 0 .5rem 1rem}}
+@media(max-width:1199.98px){.navbar>.navbar-brand{min-width:0;flex:0 1 auto;margin-right:1rem}.navbar-logo-img{max-width:100%}.navbar-toggler{flex:none;margin-left:auto}}
+@media(max-width:575.98px){.navbar{padding:.35rem .5rem}.navbar>.navbar-brand{flex:1 1 0;margin-left:.75rem!important}.navbar-toggler{margin-right:.75rem!important}.navbar-logo-img{max-height:56px}}
+/* footer */
+.site-footer{background:var(--forest-deep);color:rgba(255,255,255,.7);padding-top:clamp(3.5rem,6vw,5rem);position:relative;overflow-x:clip}
+.row{--bs-gutter-x:1.5rem}
+.footer-logo-link{display:inline-block;margin-bottom:1.25rem;line-height:0}.footer-logo{height:56px;width:auto;max-width:100%}
+.footer-heading{font-family:var(--font-display);font-weight:500;font-size:1rem;letter-spacing:-.02em;color:#fff;margin-bottom:1rem}
+.site-footer p{font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.72);margin-bottom:.55rem}
+.site-footer p.contact-line{font-size:.85rem;margin-bottom:.55rem}
+.site-footer a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .25s}.site-footer a:hover{color:var(--yellow)}
+.footer-links{list-style:none;padding:0;margin:0;columns:2;column-gap:1.5rem}.footer-links li{margin-bottom:.3rem;font-size:.85rem;line-height:1.45;break-inside:avoid}
+.footer-social{display:flex;gap:.5rem}.footer-social a{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,234,149,.4);border-radius:2px;color:var(--yellow)}
+.footer-social a:hover{background:var(--yellow);color:var(--forest)}
+.contact-line{display:flex;align-items:flex-start;gap:.7rem;margin-bottom:.7rem}.contact-line i{flex:0 0 1.25rem;text-align:center;color:var(--yellow);line-height:inherit}.contact-line a{min-width:0;overflow-wrap:anywhere}
+.subscribe-field{display:flex;flex-wrap:wrap;gap:.6rem;max-width:420px}
+.subscribe-field .form-control{flex:1 1 13rem;min-width:0;height:3rem;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important;border-radius:2px;font-size:.85rem}
+.subscribe-field .form-control::placeholder{color:rgba(255,255,255,.6);font-size:.75rem}.subscribe-field .form-control:focus{border-color:var(--yellow)!important;box-shadow:none}
+.subscribe-field .btn{height:3rem;padding:0 1.4rem;background:var(--yellow);border-color:var(--yellow);color:var(--forest);font-weight:600;font-size:.85rem;border-radius:2px}
+.subscribe-field .btn:hover{background:#fff;border-color:#fff;color:var(--forest)}
+.footer-note{font-size:.75rem;color:rgba(255,255,255,.6);display:block;margin-top:.7rem}
+.footer-bottom{background:rgba(0,0,0,.22);margin-top:3.5rem;padding:1rem 0;font-size:.72rem;color:rgba(255,255,255,.6)}.footer-bottom a{color:var(--yellow)}
+@media(max-width:991.98px){.footer-social a{width:44px;height:44px}.footer-links a,.site-footer .contact-line a{display:inline-block;padding:.45rem 0}}
+.back-to-top{position:fixed;right:1.25rem;bottom:1.25rem;display:none;width:46px;height:46px;line-height:46px;text-align:center;align-items:center;justify-content:center;background:var(--yellow)!important;color:var(--forest)!important;border:0!important;border-radius:2px!important;z-index:99;padding:0}
+.leafspire-popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);justify-content:center;align-items:center;z-index:9999}
+.leafspire-popup-card{background:#fff;padding:30px;border-radius:4px;text-align:center;width:90%;max-width:420px}.leafspire-icon{font-size:42px;margin-bottom:10px}
+.leafspire-popup-card h3{color:var(--forest);font-size:1.4rem}.leafspire-popup-card p{font-size:14px;color:#444}
+.leafspire-btn{margin-top:15px;padding:10px 20px;border:none;background:var(--forest);color:var(--yellow);border-radius:2px;cursor:pointer}
 
-            --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
-            --font-body:    'Figtree', 'Segoe UI', system-ui, sans-serif;
+/* ===== shared by the four redesigned pages ===== */
+.nav-link[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
+main{display:block}
+.band{background:var(--forest);color:#fff;padding:7.25rem 0 2.25rem}
+@media(min-width:1200px){.band{padding:8.5rem 0 2.75rem}}
+@media(max-width:575.98px){.band{padding:5.9rem 0 1.75rem}}
+.band h1{font-size:clamp(2rem,3.4vw,2.75rem);letter-spacing:-.04em;line-height:1.05;color:#fff}
+.band .lede{margin:0;max-width:34rem;font-size:1.0625rem;color:rgba(255,255,255,.82)}
+.band a:focus-visible,.band button:focus-visible,.band input:focus-visible{outline-color:var(--yellow)}
+.leaf{display:inline-block;width:.8rem;height:.8rem;background:var(--yellow);border-radius:0 100% 0 100%}
+.text-link{color:var(--forest);font-weight:600;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:4px;transition:text-decoration-color .25s,color .25s}
+.text-link:hover,.text-link:focus-visible{color:#000;text-decoration-color:var(--forest)}
+.btn-forest{display:inline-block;background:var(--forest);color:var(--yellow);font-weight:600;font-size:.95rem;letter-spacing:-.01em;padding:.8rem 1.5rem;border-radius:2px;text-decoration:none;border:1.5px solid var(--forest);transition:background-color .25s,color .25s}
+.btn-forest:hover,.btn-forest:focus-visible{background:var(--forest-deep);color:#fff}
+.btn-line{display:inline-block;background:transparent;color:var(--forest);font-weight:600;font-size:.95rem;letter-spacing:-.01em;padding:.8rem 1.5rem;border-radius:2px;text-decoration:none;border:1.5px solid var(--forest);transition:background-color .25s,color .25s}
+.btn-line:hover,.btn-line:focus-visible{background:var(--forest);color:var(--yellow)}
 
-            --transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
-        }
+.blog-band .wrap2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1rem 4rem;align-items:end}
+.blog-band .leaf{margin-bottom:1.1rem;display:block}
+@media(max-width:767.98px){.blog-band .wrap2{grid-template-columns:1fr}}
+.blog-body{padding:clamp(2.5rem,5vw,4rem) 0 clamp(4rem,8vw,6.5rem);min-height:24rem}
+.blog-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2rem 4rem;align-items:start}
+.blog-note{margin:0;max-width:24rem;color:var(--muted)}
+.chan-list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(23,64,44,.22)}
+.chan-list li{border-bottom:1px solid rgba(23,64,44,.22)}
+.chan{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.5rem;padding:1.5rem .5rem;color:var(--forest);text-decoration:none;transition:background-color .25s}
+.chan:hover,.chan:focus-visible{background:rgba(255,234,149,.4);color:var(--forest)}
+.chan-name{display:block;font-family:var(--font-display);font-weight:500;font-size:clamp(1.6rem,2.6vw,2.1rem);letter-spacing:-.04em;line-height:1.1;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:3px;text-underline-offset:7px;transition:text-decoration-color .25s}
+.chan:hover .chan-name,.chan:focus-visible .chan-name{text-decoration-color:var(--forest)}
+.chan-desc{display:block;margin-top:.3rem;font-size:.97rem;color:var(--muted)}
+.chan-go{display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border-radius:50%;border:1.5px solid var(--forest);transition:background-color .25s,transform .25s}
+.chan:hover .chan-go,.chan:focus-visible .chan-go{background:var(--yellow);transform:translate(2px,-2px)}
+@media(max-width:767.98px){.blog-grid{grid-template-columns:1fr}.chan{padding:1.25rem 0}}
 
-        *, *::before, *::after { box-sizing: border-box; }
-
-        body {
-            font-family: var(--font-body);
-            color: var(--text-body);
-            background: #ffffff;
-            font-size: 1.05rem;
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        h1, h2, h3, h4, h5 {
-            text-wrap: balance;
-            font-family: var(--font-display);
-            color: var(--dark);
-            line-height: 1.12;
-            letter-spacing: -0.015em;
-            font-weight: 700;
-        }
-
-        ::selection      { background: #cfeedb; color: #0d1b12; }
-        ::-moz-selection { background: #cfeedb; color: #0d1b12; }
-
-        a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--green-main); outline-offset: 3px; }
-        .site-footer a:focus-visible, .site-footer input:focus-visible, .site-footer button:focus-visible { outline-color: var(--sun); }
-
-        .skip-link:focus {
-            position: fixed; top: 8px; left: 8px; z-index: 10000;
-            background: #fff; color: var(--green-deep); padding: 0.6rem 1rem;
-        }
-
-        /* ===== BUTTONS ===== */
-        .btn { border-radius: 3px; font-weight: 600; letter-spacing: 0.01em; padding: 0.75rem 1.5rem; transition: var(--transition); }
-        .btn-primary { background-color: var(--green-mid); border-color: var(--green-mid); color: #fff; }
-        .btn-primary:hover, .btn-primary:focus { background-color: var(--green-deep); border-color: var(--green-deep); color: #fff; }
-
-        #spinner { z-index: 9999; }
-        .spinner-grow.text-primary { color: var(--green-main) !important; }
-        .text-primary { color: var(--green-main) !important; }
-
-        /* ===== HEADER / NAVBAR (identical on every page) =====
-           The header is fixed to the top of the screen, so --header-h tells each page's first
-           section how far to clear it. Below 992px the header row has a fixed height (--nav-h),
-           so it can never grow because the logo or the hamburger wraps onto a second line. */
-        :root {
-            --nav-h: 4.3rem;
-            --logo-max-h: 3.5rem;
-            --hero-gap: 2.5rem;
-            --header-h: var(--nav-h);
-            --hero-top: calc(var(--header-h) + var(--hero-gap));
-        }
-        @media (min-width: 576px)  { :root { --nav-h: 5.8rem; --logo-max-h: 5rem; --hero-gap: 3.25rem; } }
-        @media (min-width: 992px)  { :root { --header-h: 8.6rem; } }
-        @media (min-width: 1400px) { :root { --header-h: 9.8rem; } }
-
-        .top-bar { background: var(--green-deep); padding: 8px 0; font-size: 0.82rem; letter-spacing: 0.02em; }
-        .top-bar a { color: rgba(255,255,255,0.65); transition: var(--transition); }
-        .top-bar a:hover, .top-bar a:focus { color: var(--green-light); }
-
-        .navbar { background: #ffffff !important; box-shadow: 0 2px 14px rgba(27,67,50,0.07); padding: 0.3rem 2rem; }
-        .navbar-brand { padding-top: 0; padding-bottom: 0; }
-        .navbar-logo-img { height: auto; max-height: 108px; width: auto; max-width: 420px; object-fit: contain; display: block; }
-        .nav-link { color: var(--green-deep) !important; font-weight: 500; font-size: 0.95rem; padding: 1.5rem 0.9rem !important; transition: var(--transition); }
-        .nav-link:hover, .nav-link:focus { color: var(--green-main) !important; }
-        .nav-link.active, .nav-link[aria-current="page"] { color: var(--green-main) !important; }
-        .nav-link.nav-donate { background: var(--green-mid); color: #fff !important; padding: 0.6rem 1.5rem !important; margin-left: 1rem; border-radius: 3px; }
-        .nav-link.nav-donate:hover, .nav-link.nav-donate:focus { background: var(--green-deep); color: #fff !important; }
-        .navbar-toggler { border-color: rgba(27,67,50,0.25) !important; }
-        .navbar-toggler-icon { filter: invert(1) brightness(0.35) sepia(1) hue-rotate(90deg) saturate(1.5); }
-        @media (min-width: 992px) {
-            .nav-link { white-space: nowrap; }
-        }
-        @media (min-width: 992px) and (max-width: 1399.98px) {
-            .navbar-logo-img { max-width: 240px; max-height: 88px; }
-            .nav-link { padding: 1.5rem 0.55rem !important; font-size: 0.9rem; }
-            .nav-link.nav-donate { padding: 0.55rem 1.1rem !important; margin-left: 0.4rem; }
-        }
-        @media (max-width: 991.98px) {
-            .navbar { padding: 0.4rem 1rem; min-height: var(--nav-h); }
-            .navbar-brand { min-width: 0; max-width: calc(100% - 4.75rem); min-height: var(--logo-max-h); margin-right: 0.75rem; }
-            .navbar-logo-img { max-height: var(--logo-max-h); max-width: 320px; max-width: min(320px, 100%); }
-            .navbar-toggler { flex: none; min-width: 44px; min-height: 44px; }
-            .navbar-collapse.show { max-height: calc(100vh - var(--nav-h)); max-height: calc(100dvh - var(--nav-h)); overflow-y: auto; overscroll-behavior: contain; }
-            .nav-link { padding: 0.6rem 1rem !important; }
-            .nav-link.nav-donate { display: inline-block; margin: 0.5rem 0 0.5rem 1rem; }
-            .site-footer .footer-social a { width: 44px; height: 44px; }
-        }
-
-        /* ===== BLOG PAGE ===== */
-        .blog-soon {
-            /* Clears the fixed header, then fills the rest of the screen so the footer never floats up the page */
-            padding: max(13rem, calc(var(--header-h) + 1rem)) 0 7rem;
-            min-height: 78vh;
-            display: flex;
-            align-items: center;
-        }
-        .blog-soon .container { width: 100%; }
-        .soon-inner { max-width: 40rem; }
-        @media (min-width: 992px) { .soon-inner { margin-left: 8.333%; } }
-
-        .soon-mark {
-            display: block;
-            width: 0.95rem; height: 0.95rem;
-            background: var(--green-main);
-            border-radius: 0 100% 0 100%;
-            margin: 0 0 1.75rem;
-        }
-        .soon-title {
-            font-size: clamp(2.4rem, 5.2vw, 4rem);
-            font-weight: 750;
-            line-height: 1.04;
-            letter-spacing: -0.025em;
-            color: var(--green-deep);
-            margin: 0 0 1.5rem;
-        }
-        .soon-text {
-            font-size: 1.12rem;
-            line-height: 1.75;
-            color: var(--text-body);
-            max-width: 34rem;
-            margin: 0 0 3rem;
-        }
-
-        .read-list { list-style: none; margin: 0; padding: 0; max-width: 34rem; border-top: 1px solid var(--green-light); }
-        .read-list li { border-bottom: 1px solid var(--green-light); }
-        .read-link {
-            display: flex; align-items: baseline; justify-content: space-between; gap: 1.5rem;
-            padding: 1.15rem 0.25rem;
-            color: var(--green-deep); text-decoration: none;
-            transition: var(--transition);
-        }
-        .read-name { font-family: var(--font-display); font-weight: 650; font-size: 1.3rem; letter-spacing: -0.01em; }
-        .read-desc { display: block; font-size: 0.97rem; color: var(--text-muted); line-height: 1.5; margin-top: 0.1rem; }
-        .read-arrow { flex: none; font-size: 1.25rem; color: var(--green-mid); transition: transform 0.25s ease, color 0.25s ease; }
-        .read-link:hover, .read-link:focus-visible { color: var(--green-main); }
-        .read-link:hover .read-arrow, .read-link:focus-visible .read-arrow { transform: translate(3px, -3px); color: var(--green-main); }
-
-        @media (max-width: 991.98px) {
-            .blog-soon { padding: var(--hero-top) 0 5rem; min-height: 0; }
-        }
-        @media (max-width: 575.98px) {
-            .row { --bs-gutter-x: 1.5rem; }
-            .blog-soon { padding: var(--hero-top) 0 4rem; }
-            .soon-text { margin-bottom: 2.25rem; }
-            .read-name { font-size: 1.2rem; }
-        }
-
-        /* ===== FOOTER (same as index.html) ===== */
-        .site-footer { background: var(--dark); color: rgba(255,255,255,0.65); padding-top: 4.5rem; }
-        .footer-logo-link { display: inline-block; background: none; padding: 0; border-radius: 0; margin-bottom: 1.1rem; line-height: 0; }
-        .footer-logo { height: 56px; width: auto; max-width: 100%; display: block; background: none; }
-        .footer-tagline { color: rgba(255,255,255,0.85); font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.35; }
-        .footer-heading { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.95); margin-bottom: 1.25rem; letter-spacing: 0; }
-        .site-footer p { font-size: 0.95rem; color: rgba(255,255,255,0.65); margin-bottom: 0.6rem; }
-        .site-footer a { color: rgba(255,255,255,0.72); text-decoration: none; transition: var(--transition); }
-        .site-footer a:hover, .site-footer a:focus { color: var(--green-light); }
-        .footer-links { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1.5rem; }
-        .footer-links li { margin-bottom: 0.45rem; font-size: 0.95rem; break-inside: avoid; }
-        .footer-social { display: flex; gap: 0.5rem; }
-        .footer-social a { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(82,183,136,0.3); border-radius: 3px; font-size: 0.8rem; color: var(--green-light); }
-        .footer-social a:hover, .footer-social a:focus { background: var(--green-main); border-color: var(--green-main); color: #fff; }
-
-        .contact-line { display: flex; align-items: flex-start; gap: 0.7rem; margin-bottom: 0.7rem; font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.72); }
-        .contact-line i { flex: 0 0 1.25rem; width: 1.25rem; text-align: center; line-height: inherit; color: var(--green-soft); }
-        .contact-line a { min-width: 0; overflow-wrap: anywhere; }
-
-        .subscribe-field { display: flex; flex-wrap: wrap; gap: 0.6rem; max-width: 420px; }
-        .subscribe-field .form-control {
-            flex: 1 1 13rem; min-width: 0; height: 3rem; padding: 0.5rem 1rem;
-            background: rgba(255,255,255,0.07) !important; border: 1px solid rgba(82,183,136,0.3) !important;
-            color: #fff !important; border-radius: 3px; font-size: 0.95rem;
-        }
-        .subscribe-field .form-control::placeholder { color: rgba(255,255,255,0.55); }
-        .subscribe-field .form-control:focus { border-color: var(--green-soft) !important; box-shadow: 0 0 0 3px rgba(82,183,136,0.2); }
-        .subscribe-field .btn { flex: 0 0 auto; height: 3rem; padding: 0 1.4rem; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; }
-        .footer-note { font-size: 0.85rem; color: rgba(255,255,255,0.55); display: block; margin-top: 0.7rem; }
-        .footer-bottom { background: rgba(0,0,0,0.25); margin-top: 3.5rem; padding: 1.25rem 0; font-size: 0.85rem; color: rgba(255,255,255,0.55); }
-        .footer-bottom a { color: var(--green-light); }
-        .footer-bottom a:hover, .footer-bottom a:focus { color: #fff; }
-
-        /* ===== BACK TO TOP ===== */
-        .back-to-top { background: var(--green-mid) !important; border: none !important; border-radius: 4px !important; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; }
-        .back-to-top:hover { background: var(--green-deep) !important; }
-
-        /* ===== NEWSLETTER POPUP (same as index.html) ===== */
-        .leafspire-popup { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; z-index: 9999; }
-        .leafspire-popup-card { background: #fff; padding: 30px; border-radius: 6px; text-align: center; width: 90%; max-width: 420px; }
-        .leafspire-icon { font-size: 42px; margin-bottom: 10px; }
-        .leafspire-popup-card h3 { color: #1f6f4a; font-family: var(--font-body); font-size: 1.4rem; }
-        .leafspire-popup-card p { font-size: 14px; color: #444; }
-        .leafspire-btn { margin-top: 15px; padding: 10px 20px; border: none; background: #1f6f4a; color: white; border-radius: 3px; cursor: pointer; }
-
-        @media (prefers-reduced-motion: reduce) {
-            .read-arrow { transition: none; }
-            .read-link:hover .read-arrow, .read-link:focus-visible .read-arrow { transform: none; }
-        }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
     </style>
 </head>
 
@@ -267,24 +195,15 @@
 
     <!-- Header / Navbar Start -->
     <header class="container-fluid fixed-top px-0">
-        <div class="top-bar d-none d-lg-block">
-            <div class="px-5 text-end">
-                <small>Follow us:</small>
-                <a class="ms-3" href="https://www.facebook.com/profile.php?id=61590070211326" aria-label="Leafspire on Facebook"><i class="fab fa-facebook-f"></i></a>
-                <a class="ms-3" href="https://x.com/Leafspire" aria-label="Leafspire on X"><i class="fab fa-twitter"></i></a>
-                <a class="ms-3" href="https://youtube.com/@leafspirefoundation?si=TQPvzIE116SsMQAR" aria-label="Leafspire on YouTube"><i class="fab fa-youtube"></i></a>
-                <a class="ms-3" href="https://www.instagram.com/leafspirefoundation/" aria-label="Leafspire on Instagram"><i class="fab fa-instagram"></i></a>
-            </div>
-        </div>
-        <nav class="navbar navbar-expand-lg navbar-dark py-lg-0 px-lg-5" aria-label="Main navigation">
-            <a href="index.html" class="navbar-brand ms-0 ms-sm-4 ms-lg-0 d-flex align-items-center">
+        <nav class="navbar navbar-expand-xl navbar-dark py-xl-0 px-xl-5" aria-label="Main navigation">
+            <a href="index.html" class="navbar-brand ms-4 ms-xl-0 d-flex align-items-center">
                 <img src="img/newleaf.png" alt="Leafspire home" class="navbar-logo-img">
             </a>
-            <button type="button" class="navbar-toggler me-0 me-sm-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarCollapse">
-                <div class="navbar-nav ms-auto p-4 p-lg-0 align-items-lg-center">
+                <div class="navbar-nav ms-auto p-4 p-xl-0 align-items-xl-center">
                     <a href="about.html" class="nav-item nav-link">About</a>
                     <a href="causes.html" class="nav-item nav-link">Causes</a>
                     <a href="service.html" class="nav-item nav-link">Our Programmes</a>
@@ -300,30 +219,37 @@
     <!-- Header / Navbar End -->
 
     <main id="main">
-        <section class="blog-soon" aria-labelledby="blog-heading">
+        <section class="band blog-band" aria-labelledby="blog-heading">
             <div class="container">
-                <div class="soon-inner">
-                    <span class="soon-mark" aria-hidden="true"></span>
-                    <h1 id="blog-heading" class="soon-title">The Blog is Coming Soon.</h1>
-                    <p class="soon-text">We're working towards bringing our stories, perspectives, ideas and insights directly to this space. In the meantime, you can find our writing and updates on Substack and Medium.</p>
+                <span class="leaf" aria-hidden="true"></span>
+                <div class="wrap2">
+                    <h1 id="blog-heading">Blog</h1>
+                    <p class="lede">Stories, perspectives, ideas and insights from Leafspire.</p>
+                </div>
+            </div>
+        </section>
 
-                    <ul class="read-list">
+        <section class="blog-body" aria-label="Where to read Leafspire's writing">
+            <div class="container">
+                <div class="blog-grid">
+                    <p class="blog-note">We&rsquo;re working towards bringing our writing directly to this space. In the meantime, you can find our writing and updates on Substack and Medium.</p>
+                    <ul class="chan-list">
                         <li>
-                            <a class="read-link" href="https://substack.com/@leafspirefoundation" target="_blank" rel="noopener noreferrer">
+                            <a class="chan" href="https://substack.com/@leafspirefoundation" target="_blank" rel="noopener noreferrer">
                                 <span>
-                                    <span class="read-name">Substack</span>
-                                    <span class="read-desc">Read Leafspire on Substack.<span class="visually-hidden"> (opens in a new tab)</span></span>
+                                    <span class="chan-name">Substack</span>
+                                    <span class="chan-desc">Read Leafspire on Substack.<span class="visually-hidden"> (opens in a new tab)</span></span>
                                 </span>
-                                <span class="read-arrow" aria-hidden="true">&#8599;</span>
+                                <span class="chan-go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg></span>
                             </a>
                         </li>
                         <li>
-                            <a class="read-link" href="https://medium.com/@leafspirefoundation" target="_blank" rel="noopener noreferrer">
+                            <a class="chan" href="https://medium.com/@leafspirefoundation" target="_blank" rel="noopener noreferrer">
                                 <span>
-                                    <span class="read-name">Medium</span>
-                                    <span class="read-desc">Read Leafspire on Medium.<span class="visually-hidden"> (opens in a new tab)</span></span>
+                                    <span class="chan-name">Medium</span>
+                                    <span class="chan-desc">Read Leafspire on Medium.<span class="visually-hidden"> (opens in a new tab)</span></span>
                                 </span>
-                                <span class="read-arrow" aria-hidden="true">&#8599;</span>
+                                <span class="chan-go"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg></span>
                             </a>
                         </li>
                     </ul>
@@ -337,10 +263,10 @@
         <div class="container">
             <div class="row g-5">
                 <div class="col-lg-3 col-md-6">
+                    <!-- The white panel behind the logo has been removed: the logo now sits directly on the dark footer. -->
                     <a class="footer-logo-link" href="index.html">
                         <img class="footer-logo" src="img/oh1.png" alt="Leafspire logo">
                     </a>
-                    <p class="footer-tagline">Growing People. Greening Communities.</p>
                     <div class="footer-social">
                         <a href="https://x.com/Leafspire" aria-label="Leafspire on X"><i class="fab fa-twitter"></i></a>
                         <a href="https://www.facebook.com/profile.php?id=61590070211326" aria-label="Leafspire on Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -412,7 +338,8 @@
     <!-- Back to Top -->
     <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
-    <!-- JavaScript Libraries (same as index.html) -->
+    
+    <!-- JavaScript Libraries (unchanged) -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="lib/wow/wow.min.js"></script>
@@ -422,15 +349,32 @@
     <script src="lib/parallax/parallax.min.js"></script>
     <script src="js/main.js"></script>
 
+    
     <script>
-        /* Back to top */
+        /* ===== NAV: transparent over the hero, frosted glass once scrolled ===== */
+        (function () {
+            var header = document.querySelector('header.fixed-top');
+            if (!header) return;
+            function update() { header.classList.toggle('is-scrolled', window.scrollY > 24); }
+            update();
+            window.addEventListener('scroll', update, { passive: true });
+            var menu = document.getElementById('navbarCollapse');
+            if (menu) {
+                menu.addEventListener('show.bs.collapse', function () { header.classList.add('menu-open'); });
+                menu.addEventListener('hidden.bs.collapse', function () { header.classList.remove('menu-open'); });
+            }
+        })();
+
+        
+        /* ===== BACK TO TOP ===== */
         window.addEventListener('scroll', function () {
             var btn = document.querySelector('.back-to-top');
             if (!btn) return;
             btn.style.display = window.scrollY > 300 ? 'flex' : 'none';
         });
 
-        /* Footer newsletter subscription (same as index.html) */
+        
+        /* ===== NEWSLETTER SUBSCRIPTION (unchanged) ===== */
         var form = document.getElementById("subscribeForm");
         var popup = document.getElementById("leafspirePopup");
 
