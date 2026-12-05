@@ -7,15 +7,16 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="description" content="Explore the Leafspire merchandise collection: sweatshirts, polo and T-shirts, a reflective jacket, tote bag and CHANGEMAKER wristbands. Another way to support Leafspire's youth and community work in Kenya.">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#1b4332">
+    <meta name="theme-color" content="#17402c">
 
     <!--
-        SEO PLACEHOLDER: SITE URL (same placeholder as index.html; replace both together)
+        SEO PLACEHOLDER: SITE URL (same placeholder as index.html; replace all pages together)
         https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/
-        Keep the trailing slash. Do not publish with the placeholder in place.
+        Keep the trailing slash. Do NOT publish with the placeholder in place.
     -->
     <link rel="canonical" href="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/merch.html">
 
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Leafspire">
     <meta property="og:locale" content="en_GB">
@@ -24,19 +25,26 @@
     <meta property="og:url" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/merch.html">
     <meta property="og:image" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/img/carousel-1.png">
     <meta property="og:image:alt" content="Young leaders from the Leafspire community">
+
+    <!-- Twitter / X card -->
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Leafspire">
     <meta name="twitter:title" content="Leafspire Merchandise | Wear Your Support">
     <meta name="twitter:description" content="Leafspire merchandise: a way to show your connection to the initiative and support its youth and community work in Kenya.">
     <meta name="twitter:image" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/img/carousel-1.png">
 
     <link rel="shortcut icon" href="img/leafspirelogo.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500&display=swap" rel="stylesheet">
+
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
     <link href="lib/animate/animate.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
 
@@ -44,282 +52,142 @@
     <script>document.documentElement.classList.add('js');</script>
 
     <style>
-        /* ===== DESIGN TOKENS (existing greens preserved; sun and water added as supporting colours) ===== */
-        :root {
-            --green-deep:   #1b4332;
-            --green-mid:    #2d6a4f;
-            --green-main:   #40916c;
-            --green-soft:   #52b788;
-            --green-light:  #b7e4c7;
-            --green-pale:   #d8f3dc;
-            --green-mist:   #f0faf3;
-            --white:        #ffffff;
-            --dark:         #0d1b12;
-            --text-body:    #34453a;
-            --text-muted:   #5a6e61;
-            --sun:          #f0b429;
-            --sun-bright:   #ffc94d;
-            --water:        #4f9fb8;
+/* ===== Shared with index.html (copied verbatim: tokens, base, links, header, footer, back-to-top, popup) ===== */
+:root{--forest:#17402c;--forest-deep:#0f2f20;--yellow:#FFEA95;--white:#fff;--ink:#1d2f25;--muted:#475a4f;
+--font-display:'Sharp Grotesk','Plus Jakarta Sans','Inter',sans-serif;--font-body:'Inter','DM Sans',sans-serif;
+--sec:clamp(4.5rem,9vw,8rem);--leaf:clamp(24px,3.6vw,52px);--gut:clamp(1.25rem,5vw,3rem)}
+html{scroll-padding-top:6rem}@media(min-width:992px){html{scroll-padding-top:9rem}}
+*,*::before,*::after{box-sizing:border-box}
+body{font-family:var(--font-body);color:var(--ink);background:#fff;font-size:1.0625rem;line-height:1.65;letter-spacing:-.01em;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+.forest a:focus-visible,.site-footer a:focus-visible,.site-footer input:focus-visible,.site-footer button:focus-visible,.stories a:focus-visible{outline-color:var(--yellow)}
+.skip-link:focus{position:fixed;top:8px;left:8px;z-index:10000;background:#fff;color:var(--forest);padding:.6rem 1rem}
+#spinner{z-index:9999}.spinner-grow.text-primary{color:var(--forest)!important}
+/* type */
+h1,h2,h3{font-family:var(--font-display);font-weight:500;color:inherit;overflow-wrap:break-word;text-wrap:balance;margin:0}
+.cta{display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:600;letter-spacing:-.01em;line-height:1.4;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:rgba(23,64,44,.3);transition:text-decoration-color .25s,color .25s}
+.cta .arr{display:inline-block;transition:transform .25s}
+.cta:hover .arr,.cta:focus-visible .arr{transform:translateX(6px)}
+.cta:hover{color:inherit;text-decoration-color:currentColor}
+.forest .cta{color:#fff;text-decoration-color:var(--yellow)}.forest .cta:hover{color:var(--yellow)}
+.s{position:relative;padding-block:var(--sec);overflow-x:clip}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:var(--gut);position:relative}
+.forest{background:var(--forest);color:#fff}.yellow{background:var(--yellow);color:var(--forest)}
+.btn-forest{display:inline-block;margin-top:1.75rem;background:var(--forest);color:var(--yellow);font-weight:600;font-size:.95rem;letter-spacing:-.01em;padding:.85rem 1.5rem;border-radius:2px;text-decoration:none;transition:background .25s,transform .25s}
+.btn-forest:hover,.btn-forest:focus-visible{background:var(--forest-deep);color:#fff}
+/* header (behaviour unchanged) */
+.navbar{background:transparent!important;box-shadow:none;border-bottom:1px solid transparent;padding:.3rem 2rem;-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);transition:background-color .4s ease,border-color .4s ease,box-shadow .4s ease,-webkit-backdrop-filter .4s ease,backdrop-filter .4s ease}
+/* pinned: the template script nudges .fixed-top upward on scroll (it hid the old top bar); keep it locked at the top edge */
+header.fixed-top{position:fixed!important;top:0!important;left:0;right:0;width:100%;transform:none!important;z-index:1030}
+/* scrolled (or mobile menu open): frosted glass */
+header.is-scrolled .navbar,header.menu-open .navbar{background:rgba(255,255,255,.74)!important;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom-color:rgba(23,64,44,.1);box-shadow:0 4px 20px rgba(15,47,32,.05)}
+/* top of page: blend into the hero, so logo and links go light */
+header:not(.is-scrolled):not(.menu-open) .navbar-logo-img{filter:brightness(0) invert(1)}
+header:not(.is-scrolled):not(.menu-open) .nav-link:not(.nav-donate){color:#fff!important}
+header:not(.is-scrolled):not(.menu-open) .navbar-toggler{border-color:rgba(255,255,255,.55)!important}
+header:not(.is-scrolled):not(.menu-open) .navbar-toggler-icon{filter:none}
+.navbar-logo-img,.nav-link,.navbar-toggler-icon{transition:filter .4s ease,color .25s}
+@media(prefers-reduced-motion:reduce){.navbar,.navbar-logo-img{transition:none}}
+.navbar-brand{padding:0}.navbar-logo-img{height:auto;max-height:90px;width:auto;max-width:320px;object-fit:contain;display:block}
+.nav-link{color:var(--forest)!important;font-weight:500;font-size:.95rem;padding:1.5rem .9rem!important;transition:color .25s}
+.nav-link:hover,.nav-link:focus{color:#000!important;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
+.nav-link.nav-donate{background:var(--forest);color:var(--yellow)!important;padding:.6rem 1.6rem!important;margin-left:1rem;border-radius:999px;border:1.5px solid rgba(255,255,255,.6);text-decoration:none}
+.nav-link.nav-donate:hover{background:var(--forest-deep);border-color:rgba(255,255,255,.85)}
+.nav-link.nav-donate:focus,.nav-link.nav-donate:focus-visible{outline:2px solid rgba(255,255,255,.7);outline-offset:2px;text-decoration:none}
+.navbar-toggler{border-color:rgba(23,64,44,.3)!important}.navbar-toggler-icon{filter:invert(1) brightness(.35) sepia(1) hue-rotate(90deg) saturate(1.5)}
+@media(max-width:991.98px){.navbar{padding:.4rem 1rem}.nav-link{padding:.6rem 1rem!important}.nav-link.nav-donate{display:inline-block;margin:.5rem 0 .5rem 1rem}}
+@media(max-width:1199.98px){.navbar>.navbar-brand{min-width:0;flex:0 1 auto;margin-right:1rem}.navbar-logo-img{max-width:100%}.navbar-toggler{flex:none;margin-left:auto}}
+@media(max-width:575.98px){.navbar{padding:.35rem .5rem}.navbar>.navbar-brand{flex:1 1 0;margin-left:.75rem!important}.navbar-toggler{margin-right:.75rem!important}.navbar-logo-img{max-height:56px}}
+/* footer */
+.site-footer{background:var(--forest-deep);color:rgba(255,255,255,.7);padding-top:clamp(3.5rem,6vw,5rem);position:relative;overflow-x:clip}
+.row{--bs-gutter-x:1.5rem}
+.footer-logo-link{display:inline-block;margin-bottom:1.25rem;line-height:0}.footer-logo{height:56px;width:auto;max-width:100%}
+.footer-heading{font-family:var(--font-display);font-weight:500;font-size:1rem;letter-spacing:-.02em;color:#fff;margin-bottom:1rem}
+.site-footer p{font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.72);margin-bottom:.55rem}
+.site-footer p.contact-line{font-size:.85rem;margin-bottom:.55rem}
+.site-footer a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .25s}.site-footer a:hover{color:var(--yellow)}
+.footer-links{list-style:none;padding:0;margin:0;columns:2;column-gap:1.5rem}.footer-links li{margin-bottom:.3rem;font-size:.85rem;line-height:1.45;break-inside:avoid}
+.footer-social{display:flex;gap:.5rem}.footer-social a{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,234,149,.4);border-radius:2px;color:var(--yellow)}
+.footer-social a:hover{background:var(--yellow);color:var(--forest)}
+.contact-line{display:flex;align-items:flex-start;gap:.7rem;margin-bottom:.7rem}.contact-line i{flex:0 0 1.25rem;text-align:center;color:var(--yellow);line-height:inherit}.contact-line a{min-width:0;overflow-wrap:anywhere}
+.subscribe-field{display:flex;flex-wrap:wrap;gap:.6rem;max-width:420px}
+.subscribe-field .form-control{flex:1 1 13rem;min-width:0;height:3rem;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important;border-radius:2px;font-size:.85rem}
+.subscribe-field .form-control::placeholder{color:rgba(255,255,255,.6);font-size:.75rem}.subscribe-field .form-control:focus{border-color:var(--yellow)!important;box-shadow:none}
+.subscribe-field .btn{height:3rem;padding:0 1.4rem;background:var(--yellow);border-color:var(--yellow);color:var(--forest);font-weight:600;font-size:.85rem;border-radius:2px}
+.subscribe-field .btn:hover{background:#fff;border-color:#fff;color:var(--forest)}
+.footer-note{font-size:.75rem;color:rgba(255,255,255,.6);display:block;margin-top:.7rem}
+.footer-bottom{background:rgba(0,0,0,.22);margin-top:3.5rem;padding:1rem 0;font-size:.72rem;color:rgba(255,255,255,.6)}.footer-bottom a{color:var(--yellow)}
+@media(max-width:991.98px){.footer-social a{width:44px;height:44px}.footer-links a,.site-footer .contact-line a{display:inline-block;padding:.45rem 0}}
+.back-to-top{position:fixed;right:1.25rem;bottom:1.25rem;display:none;width:46px;height:46px;line-height:46px;text-align:center;align-items:center;justify-content:center;background:var(--yellow)!important;color:var(--forest)!important;border:0!important;border-radius:2px!important;z-index:99;padding:0}
+.leafspire-popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);justify-content:center;align-items:center;z-index:9999}
+.leafspire-popup-card{background:#fff;padding:30px;border-radius:4px;text-align:center;width:90%;max-width:420px}.leafspire-icon{font-size:42px;margin-bottom:10px}
+.leafspire-popup-card h3{color:var(--forest);font-size:1.4rem}.leafspire-popup-card p{font-size:14px;color:#444}
+.leafspire-btn{margin-top:15px;padding:10px 20px;border:none;background:var(--forest);color:var(--yellow);border-radius:2px;cursor:pointer}
 
-            --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
-            --font-body:    'Figtree', 'Segoe UI', system-ui, sans-serif;
+/* ===== Shared by these two pages ===== */
+.forest a:focus-visible,.yellow a:focus-visible{outline-color:var(--yellow)}
+.yellow a:focus-visible{outline-color:var(--forest)}
+.prose a{color:var(--forest);font-weight:500;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:3px;transition:text-decoration-color .25s}
+.prose a:hover{text-decoration-color:currentColor}
+.sec-h{font-size:clamp(1.4rem,2.2vw,1.75rem);letter-spacing:-.035em;line-height:1.15}
 
-            /* The leaf corner: two opposite corners rounded, two square. Used on photographs and one panel as a recurring identity motif. */
-            --leaf:    clamp(48px, 9vw, 130px);
-            --leaf-sm: clamp(28px, 5vw, 64px);
 
-            --transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
-        }
-
-        *, *::before, *::after { box-sizing: border-box; }
-
-        body {
-            font-family: var(--font-body);
-            color: var(--text-body);
-            background: #ffffff;
-            font-size: 1rem;
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        h1, h2, h3, h4, h5 {
-            text-wrap: balance;
-            font-family: var(--font-display);
-            color: var(--dark);
-            line-height: 1.12;
-            letter-spacing: -0.015em;
-            font-weight: 700;
-            overflow-wrap: break-word;
-        }
-
-        ::selection      { background: #cfeedb; color: #0d1b12; }
-        ::-moz-selection { background: #cfeedb; color: #0d1b12; }
-
-        /* Keyboard focus: green on light sections, gold on dark ones */
-        a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--green-main); outline-offset: 3px; }
-        .hero-wrap a:focus-visible, .mission-band a:focus-visible, .stories-section a:focus-visible,
-        .donate-section a:focus-visible, .site-footer a:focus-visible, .site-footer input:focus-visible,
-        .site-footer button:focus-visible { outline-color: var(--sun); }
-
-        .skip-link:focus {
-            position: fixed; top: 8px; left: 8px; z-index: 10000;
-            background: #fff; color: var(--green-deep); padding: 0.6rem 1rem;
-        }
-
-        /* ===== BUTTONS ===== */
-        .btn { border-radius: 3px; font-weight: 600; font-size: 0.95rem; letter-spacing: 0.01em; padding: 0.7rem 1.4rem; transition: var(--transition); }
-        .btn-primary { background-color: var(--green-mid); border-color: var(--green-mid); color: #fff; }
-        .btn-primary:hover, .btn-primary:focus { background-color: var(--green-deep); border-color: var(--green-deep); color: #fff; }
-        .btn-outline-primary { border-color: var(--green-mid); color: var(--green-mid); }
-        .btn-outline-primary:hover, .btn-outline-primary:focus { background-color: var(--green-mid); border-color: var(--green-mid); color: #fff; }
-        .btn-outline-light { border-color: rgba(255,255,255,0.7); }
-        .btn-outline-light:hover, .btn-outline-light:focus { background-color: #fff; color: var(--green-deep); }
-        .btn-sun { background: var(--sun); border: 1px solid var(--sun); color: #16281d; }
-        .btn-sun:hover, .btn-sun:focus { background: var(--sun-bright); border-color: var(--sun-bright); color: #16281d; }
-        .btn-row { display: flex; flex-wrap: wrap; gap: 0.9rem; }
-
-        .text-link { color: var(--green-mid); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(45,106,79,0.35); text-underline-offset: 4px; transition: var(--transition); }
-        .text-link:hover, .text-link:focus { color: var(--green-deep); text-decoration-color: currentColor; }
-
-        #spinner { z-index: 9999; }
-        .spinner-grow.text-primary { color: var(--green-main) !important; }
-        .text-primary { color: var(--green-main) !important; }
-
-        /* ===== TOP BAR + NAVBAR (unchanged in behaviour) ===== */
-        .top-bar { background: var(--green-deep); padding: 8px 0; font-size: 0.82rem; letter-spacing: 0.02em; }
-        .top-bar a { color: rgba(255,255,255,0.65); transition: var(--transition); }
-        .top-bar a:hover, .top-bar a:focus { color: var(--green-light); }
-
-        .navbar { background: #ffffff !important; box-shadow: 0 2px 14px rgba(27,67,50,0.07); padding: 0.3rem 2rem; }
-        .navbar-brand { padding-top: 0; padding-bottom: 0; }
-        .navbar-logo-img { height: auto; max-height: 108px; width: auto; max-width: 420px; object-fit: contain; display: block; }
-        .nav-link { color: var(--green-deep) !important; font-weight: 500; font-size: 0.95rem; padding: 1.5rem 0.9rem !important; transition: var(--transition); }
-        .nav-link:hover, .nav-link:focus { color: var(--green-main) !important; }
-        .nav-link.nav-donate { background: var(--green-mid); color: #fff !important; padding: 0.6rem 1.5rem !important; margin-left: 1rem; border-radius: 3px; }
-        .nav-link.nav-donate:hover, .nav-link.nav-donate:focus { background: var(--green-deep); color: #fff !important; }
-        .navbar-toggler { border-color: rgba(27,67,50,0.25) !important; }
-        .navbar-toggler-icon { filter: invert(1) brightness(0.35) sepia(1) hue-rotate(90deg) saturate(1.5); }
-
-        
-        /* ===== FOOTER ===== */
-        .site-footer { background: var(--dark); color: rgba(255,255,255,0.65); padding-top: 4.5rem; }
-        /* Logo: the old white panel (background + padding + radius) is removed so the logo sits directly on the dark footer */
-        .footer-logo-link { display: inline-block; background: none; padding: 0; border-radius: 0; margin-bottom: 1.1rem; line-height: 0; }
-        .footer-logo { height: 56px; width: auto; max-width: 100%; display: block; background: none; }
-        .footer-tagline { color: rgba(255,255,255,0.85); font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.35; }
-        .footer-heading { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.95); margin-bottom: 1.25rem; letter-spacing: 0; }
-        .site-footer p { font-size: 0.95rem; color: rgba(255,255,255,0.65); margin-bottom: 0.6rem; }
-        .site-footer a { color: rgba(255,255,255,0.72); text-decoration: none; transition: var(--transition); }
-        .site-footer a:hover, .site-footer a:focus { color: var(--green-light); }
-        .footer-links { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1.5rem; }
-        .footer-links li { margin-bottom: 0.45rem; font-size: 0.95rem; break-inside: avoid; }
-        .footer-social { display: flex; gap: 0.5rem; }
-        .footer-social a { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(82,183,136,0.3); border-radius: 3px; font-size: 0.8rem; color: var(--green-light); }
-        .footer-social a:hover, .footer-social a:focus { background: var(--green-main); border-color: var(--green-main); color: #fff; }
-
-        /* Contact lines: icon and text sit in a flex row, so a long email address wraps beside the icon instead of running under it */
-        .contact-line { display: flex; align-items: flex-start; gap: 0.7rem; margin-bottom: 0.7rem; font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.72); }
-        .contact-line i { flex: 0 0 1.25rem; width: 1.25rem; text-align: center; line-height: inherit; color: var(--green-soft); }
-        .contact-line a { min-width: 0; overflow-wrap: anywhere; }
-
-        /* Subscribe form: input and button share a flex row, so nothing is positioned on top of anything else */
-        .subscribe-field { display: flex; flex-wrap: wrap; gap: 0.6rem; max-width: 420px; }
-        .subscribe-field .form-control {
-            flex: 1 1 13rem; min-width: 0; height: 3rem; padding: 0.5rem 1rem;
-            background: rgba(255,255,255,0.07) !important; border: 1px solid rgba(82,183,136,0.3) !important;
-            color: #fff !important; border-radius: 3px; font-size: 0.95rem;
-        }
-        .subscribe-field .form-control::placeholder { color: rgba(255,255,255,0.55); }
-        .subscribe-field .form-control:focus { border-color: var(--green-soft) !important; box-shadow: 0 0 0 3px rgba(82,183,136,0.2); }
-        .subscribe-field .btn { flex: 0 0 auto; height: 3rem; padding: 0 1.4rem; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; }
-        .footer-note { font-size: 0.85rem; color: rgba(255,255,255,0.55); display: block; margin-top: 0.7rem; }
-        .footer-bottom { background: rgba(0,0,0,0.25); margin-top: 3.5rem; padding: 1.25rem 0; font-size: 0.85rem; color: rgba(255,255,255,0.55); }
-        .footer-bottom a { color: var(--green-light); }
-        .footer-bottom a:hover, .footer-bottom a:focus { color: #fff; }
-
-        /* ===== BACK TO TOP ===== */
-        .back-to-top { background: var(--green-mid) !important; border: none !important; border-radius: 4px !important; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; }
-        .back-to-top:hover { background: var(--green-deep) !important; }
-
-        /* ===== NEWSLETTER POPUP (existing behaviour) ===== */
-        .leafspire-popup { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; z-index: 9999; }
-        .leafspire-popup-card { background: #fff; padding: 30px; border-radius: 6px; text-align: center; width: 90%; max-width: 420px; }
-        .leafspire-icon { font-size: 42px; margin-bottom: 10px; }
-        .leafspire-popup-card h3 { color: #1f6f4a; font-family: var(--font-body); font-size: 1.4rem; }
-        .leafspire-popup-card p { font-size: 14px; color: #444; }
-        .leafspire-btn { margin-top: 15px; padding: 10px 20px; border: none; background: #1f6f4a; color: white; border-radius: 3px; cursor: pointer; }
-
-        
-        /* ===== SHARED SECTION STYLES =====
-   merch.html used these classes (.sec, .sec-mist, .h-section, .lead-copy) without defining them, so on every screen
-   size those sections had no padding, no mist background and an unsized heading. These are the same rules, with
-   the same values, that programme.html carries (copied from service.html). */
-.sec { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
-.sec-mist { background: var(--green-mist); }
-.h-section { font-size: clamp(1.65rem, 1.2rem + 1.8vw, 2.4rem); margin: 0 0 1.2rem; }
-.lead-copy { font-size: 1.05rem; line-height: 1.7; color: var(--text-body); max-width: 38rem; }
-
-/* ===== MERCH PAGE ===== */
-.m-hero { padding: clamp(7.5rem, 5rem + 7vw, 10.5rem) 0 clamp(3.5rem, 7vw, 5rem); background: var(--green-mist); overflow: hidden; }
-.m-hero h1 { font-size: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em; margin: 0 0 1.2rem; color: var(--green-deep); }
-.m-hero p.intro-copy { font-size: 1.05rem; max-width: 32rem; margin: 0 0 1.75rem; }
-.m-status { font-weight: 600; font-size: 0.95rem; color: var(--green-mid); margin: 1.6rem 0 0; display: flex; align-items: flex-start; gap: 0.6rem; max-width: 32rem; }
-.m-status::before { content: ""; width: 0.75rem; height: 0.75rem; margin-top: 0.45rem; background: var(--sun); border-radius: 0 100% 0 100%; flex: none; }
-
-/* Product image frames: a fixed square container, image shown whole (contain) so no logo or detail is ever cropped */
-.ph { position: relative; display: block; width: 100%; aspect-ratio: var(--ar, 1 / 1); background: #f6f3ea; overflow: hidden; margin: 0; }
-.ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-.leaf-a { border-radius: var(--leaf) 0 var(--leaf) 0; } .leaf-b { border-radius: 0 var(--leaf) 0 var(--leaf); }
-.leaf-a-sm { border-radius: var(--leaf-sm) 0 var(--leaf-sm) 0; } .leaf-b-sm { border-radius: 0 var(--leaf-sm) 0 var(--leaf-sm); }
-
-.collage { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 1.25rem; align-items: end; }
-.collage .col2 { display: grid; gap: 1.25rem; padding-bottom: 2.5rem; }
-
-.sec-dark { background: var(--green-deep); color: #fff; padding: clamp(3.5rem, 6.5vw, 5rem) 0; }
-.sec-dark .statement { font-family: var(--font-display); font-size: clamp(1.5rem, 1.1rem + 1.5vw, 2.1rem); line-height: 1.22; font-weight: 600; letter-spacing: -0.02em; color: #fff; margin: 0; max-width: 24em; }
-.sec-dark p { color: rgba(255,255,255,0.88); max-width: 30rem; margin: 0 0 1rem; }
-.sec-dark .text-link { color: var(--green-light); text-decoration-color: rgba(183,228,199,0.45); }
-.sec-dark .text-link:hover, .sec-dark .text-link:focus { color: #fff; }
-.sec-dark a:focus-visible, .enquire a:focus-visible { outline-color: var(--sun); }
-
-.ways h3 { font-size: clamp(1.2rem, 1rem + 0.7vw, 1.4rem); margin-bottom: 0.6rem; }
-.ways p { max-width: 24rem; margin: 0; }
-
-/* Collection grid: 1 column on phones, 2 on tablets, 3-4 on desktop; a short last row is centred */
-.m-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem 1.75rem; list-style: none; margin: 2.5rem 0 0; padding: 0; }
-.m-grid > li { flex: 0 0 100%; max-width: 100%; }
-@media (min-width: 576px) { .m-grid > li { flex-basis: calc(50% - 0.875rem); max-width: calc(50% - 0.875rem); } }
-@media (min-width: 992px) { .m-grid > li { flex-basis: calc(33.333% - 1.17rem); max-width: calc(33.333% - 1.17rem); } }
-.m-card { margin: 0; height: 100%; }
-.m-card .ph { border: 1px solid rgba(27,67,50,0.12); }
-.m-card .code { display: block; margin: 1rem 0 0.2rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green-mid); }
-.m-card h3 { font-size: clamp(1.1rem, 1rem + 0.4vw, 1.25rem); line-height: 1.2; margin: 0 0 0.45rem; }
-.m-card p { margin: 0 0 0.7rem; font-size: 0.95rem; line-height: 1.6; }
-.m-card .detail { font-size: 0.875rem; font-weight: 600; color: var(--green-deep); padding-left: 0.9rem; border-left: 3px solid var(--sun); margin: 0; line-height: 1.45; }
-
-.growing { background: var(--green-pale); padding: clamp(3.5rem, 6vw, 4.5rem) 0; }
-.growing h2 { font-size: clamp(1.65rem, 1.2rem + 1.8vw, 2.4rem); margin-bottom: 1rem; }
-.growing p { max-width: 36rem; }
-.idea-list { list-style: none; padding: 0; margin: 1.4rem 0 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
-.idea-list li { padding: 0.35rem 1rem; border: 1px dashed var(--green-main); color: var(--green-deep); font-weight: 600; font-size: 0.9rem; background: rgba(255,255,255,0.5); }
-
-.enquire { background: var(--green-mid); color: #fff; padding: clamp(3.5rem, 6.5vw, 5rem) 0; }
-.enquire h2 { color: #fff; font-size: clamp(1.65rem, 1.2rem + 1.8vw, 2.4rem); margin: 0; }
-.enquire p { color: rgba(255,255,255,0.92); font-size: 1.05rem; max-width: 34rem; margin: 0 0 1.5rem; }
-.enquire .alt { font-size: 0.95rem; margin: 1.4rem 0 0; }
-.enquire .alt a { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-
-/* ===== NAV: eight items need the full menu to collapse until 1200px ===== */
-@media (min-width: 992px) and (max-width: 1199.98px) {
-    .navbar { padding: 0.4rem 1rem; }
-    .nav-link { padding: 0.6rem 1rem !important; }
-    .nav-link.nav-donate { display: inline-block; margin: 0.5rem 0 0.5rem 1rem; }
-    .navbar-logo-img { max-height: 80px; max-width: 320px; }
+/* ===== Merch: forest title band, product catalogue, one enquiry panel inside the grid ===== */
+.m-band{padding:5.75rem 0 clamp(1.75rem,3.5vw,2.5rem);border-radius:0 0 var(--leaf) 0}
+@media(min-width:576px){.m-band{padding-top:7.25rem}}
+.m-band .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1rem clamp(2rem,6vw,6rem);align-items:end}
+.m-band h1{font-size:clamp(1.9rem,3.4vw,2.75rem);letter-spacing:-.04em;line-height:1.05}
+.m-intro{margin:0 0 1.1rem;max-width:34rem;color:rgba(255,255,255,.92)}
+.m-links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem}
+@media(max-width:800px){.m-band .wrap{grid-template-columns:minmax(0,1fr)}}
+/* collection */
+.collection{padding-block:clamp(2.25rem,4.5vw,3.5rem) clamp(2.5rem,5vw,4rem)}
+.coll-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 1.5rem;margin-bottom:clamp(1.5rem,3vw,2.25rem)}
+.coll-head p{margin:0;color:var(--muted);font-size:.95rem;max-width:42rem}
+.items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.25rem 1.5rem}
+@media(max-width:991.98px){.items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* image frame: one square for every product, photo shown whole (never cropped); backdrop is the one used on the old page's photos */
+.shot{position:relative;margin:0;aspect-ratio:1/1;overflow:hidden;background:#f6f3ea;border-radius:clamp(18px,2.2vw,32px) 0 clamp(18px,2.2vw,32px) 0}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.code{display:block;margin-top:.85rem;font-size:.8rem;line-height:1.3;color:var(--muted)}
+.item h3{font-size:1.1rem;letter-spacing:-.03em;line-height:1.2;margin:.1rem 0 .4rem}
+.item p{margin:0 0 .5rem;font-size:.93rem;line-height:1.55}
+.item .detail{font-size:.85rem;color:var(--muted)}
+.item{display:flex;flex-direction:column}.item-t{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.item .cta{font-size:.9rem;margin-top:auto;padding-top:.3rem}
+@media(max-width:575.98px){
+ .items{grid-template-columns:minmax(0,1fr);gap:1.75rem}
+ .item{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:0 1rem;align-items:start}
+ .item .code{margin-top:0}
 }
-@media (min-width: 1200px) and (max-width: 1399.98px) {
-    .navbar-logo-img { max-height: 90px; max-width: 300px; }
-    .nav-link { padding: 1.5rem 0.6rem !important; font-size: 0.92rem; }
-    .nav-link.nav-donate { padding: 0.6rem 1.2rem !important; margin-left: 0.5rem; }
-}
+/* enquiry panel */
+.enq{display:flex;flex-direction:column;align-items:flex-start;background:var(--forest);color:#fff;padding:clamp(1.35rem,2.4vw,1.85rem);border-radius:clamp(18px,2.2vw,32px) 0 clamp(18px,2.2vw,32px) 0}
+.enq h2{font-size:1.4rem;letter-spacing:-.035em;line-height:1.1;margin-bottom:.75rem}
+.enq p{margin:0 0 1rem;font-size:.93rem;line-height:1.55;color:rgba(255,255,255,.92)}
+.enq .btn-yellow{display:inline-flex;justify-content:center;background:var(--yellow);color:var(--forest);font-weight:600;font-size:.95rem;letter-spacing:-.01em;padding:.8rem 1.25rem;border-radius:2px;text-decoration:none;transition:background .25s}
+.enq .btn-yellow:hover,.enq .btn-yellow:focus-visible{background:#fff;color:var(--forest)}
+.enq .cta{color:#fff;text-decoration-color:var(--yellow);margin-top:.9rem;font-size:.9rem}.enq .cta:hover{color:var(--yellow)}
+.enq .alt{margin:1.1rem 0 0;font-size:.85rem;color:rgba(255,255,255,.8)}
+.enq .alt a{color:#fff;text-decoration:underline;text-decoration-color:var(--yellow);text-underline-offset:3px;}.enq .alt a:last-of-type{white-space:nowrap}.enq .alt a:hover{color:var(--yellow)}
+.enq a:focus-visible{outline-color:var(--yellow)}
+@media(max-width:575.98px){.enq{border-radius:var(--leaf) 0 var(--leaf) 0}}
+/* why merchandise */
+.why{padding-block:clamp(2.5rem,5vw,4rem);border-top:1px solid rgba(23,64,44,.12)}
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:2rem clamp(2rem,6vw,6rem)}
+.why h2{max-width:17em;margin-bottom:1rem}
+.why h3{font-size:1.125rem;letter-spacing:-.025em;line-height:1.25;margin-bottom:.8rem}
+.why p{margin:0 0 .85rem;max-width:36rem}
+.why p:last-child{margin-bottom:0}
+@media(max-width:800px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+/* ideas not yet available: the accent colour marks "not available yet" */
+.grow{padding-block:clamp(2rem,4vw,3rem)}
+.grow .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:.75rem clamp(2rem,6vw,6rem);align-items:start}
+.grow p{margin:0 0 .85rem;max-width:36rem}
+.ideas{display:flex;flex-wrap:wrap;gap:.35rem 0;list-style:none;margin:0;padding:0;font-weight:500}
+.ideas li{padding:0 1rem}.ideas li:first-child{padding-left:0}.ideas li+li{border-left:1px solid rgba(23,64,44,.45)}
+@media(max-width:800px){.grow .wrap{grid-template-columns:minmax(0,1fr)}}
 
-@media (max-width: 991.98px) {
-    .navbar { padding: 0.4rem 1rem; }
-    .nav-link { padding: 0.6rem 1rem !important; }
-    .nav-link.nav-donate { display: inline-block; margin: 0.5rem 0 0.5rem 1rem; }
-    .navbar-logo-img { max-height: 80px; max-width: 320px; }
-    .collage { margin-top: 2rem; }
-}
-@media (max-width: 575.98px) {
-    .row { --bs-gutter-x: 1.5rem; }
-    .btn-row .btn { flex: 1 1 auto; text-align: center; }
-}
-
-        /* =====================================================================
-           RESPONSIVE CORRECTIONS (identical block on merch, programme and reports)
-           Header, anchors, tap targets and footer. Safe to move into css/style.css
-           later; nothing here changes the desktop appearance.
-           ===================================================================== */
-
-        /* Anchor links (#collection, #enquire, #main) stop below the fixed header instead of beneath it */
-        html { scroll-padding-top: 6.5rem; }
-        @media (min-width: 992px) { html { scroll-padding-top: 10rem; } }
-
-        /* Open mobile menu: leave room for the header it sits inside. Under 992px the header is the navbar only (about 93px);
-           from 992px to 1199px the top bar is also showing (about 131px). dvh follows the real visible height on phones. */
-        @media (max-width: 1199.98px) {
-            .navbar-collapse { max-height: calc(100vh - 100px); max-height: calc(100dvh - 100px); overflow-y: auto; }
-        }
-        @media (min-width: 992px) and (max-width: 1199.98px) {
-            .navbar-collapse { max-height: calc(100vh - 140px); max-height: calc(100dvh - 140px); }
-        }
-
-        /* Hamburger: a comfortable tap target, never shrunk by the logo */
-        @media (max-width: 991.98px) {
-            .navbar > .navbar-toggler { flex: none; min-width: 44px; min-height: 44px; }
-        }
-
-        /* Phones: the logo, its side margins and the hamburger used to add up to more than the screen, so the hamburger
-           wrapped onto a second row and the header grew taller. Side margins now match the page gutter and the logo
-           scales (keeping its proportions) into whatever width is left beside the hamburger. */
-        @media (max-width: 575.98px) {
-            .navbar { padding: 0.4rem 0.75rem; }
-            .navbar > .navbar-brand { margin-left: 0 !important; margin-right: 0.75rem; min-width: 0; }
-            .navbar > .navbar-toggler { margin-right: 0 !important; }
-            .navbar-logo-img { max-width: min(320px, calc(100vw - 6rem)); }
-        }
-
-        /* Touch devices and phones: larger footer tap targets, same look */
-        @media (max-width: 575.98px) {
-            .footer-social a { width: 40px; height: 40px; }
-            .footer-links li { margin-bottom: 0.15rem; }
-            .footer-links a { display: inline-block; padding: 0.3rem 0; }
-        }
-
-        /* Merch: tighter collage gutters on phones so the three photographs are not cramped */
-        @media (max-width: 575.98px) {
-            .collage, .collage .col2 { gap: 0.85rem; }
-            .collage .col2 { padding-bottom: 1.5rem; }
-        }
     </style>
 </head>
 
@@ -332,17 +200,8 @@
     </div>
     <!-- Spinner End -->
 
-    <!-- Header / Navbar Start -->
+    <!-- Header / Navbar Start (identical to index.html) -->
     <header class="container-fluid fixed-top px-0">
-        <div class="top-bar d-none d-lg-block">
-            <div class="px-5 text-end">
-                <small>Follow us:</small>
-                <a class="ms-3" href="https://www.facebook.com/profile.php?id=61590070211326" aria-label="Leafspire on Facebook"><i class="fab fa-facebook-f"></i></a>
-                <a class="ms-3" href="https://x.com/Leafspire" aria-label="Leafspire on X"><i class="fab fa-twitter"></i></a>
-                <a class="ms-3" href="https://youtube.com/@leafspirefoundation?si=TQPvzIE116SsMQAR" aria-label="Leafspire on YouTube"><i class="fab fa-youtube"></i></a>
-                <a class="ms-3" href="https://www.instagram.com/leafspirefoundation/" aria-label="Leafspire on Instagram"><i class="fab fa-instagram"></i></a>
-            </div>
-        </div>
         <nav class="navbar navbar-expand-xl navbar-dark py-xl-0 px-xl-5" aria-label="Main navigation">
             <a href="index.html" class="navbar-brand ms-4 ms-xl-0 d-flex align-items-center">
                 <img src="img/newleaf.png" alt="Leafspire home" class="navbar-logo-img">
@@ -366,178 +225,141 @@
     </header>
     <!-- Header / Navbar End -->
 
-    
     <main id="main">
 
-        <!-- HERO -->
-        <section class="m-hero" aria-labelledby="merch-title">
-            <div class="container">
-                <div class="row align-items-end gy-4 gx-lg-5">
-                    <div class="col-lg-6 order-2 order-lg-1">
-                        <div class="collage">
-                            <div class="ph leaf-a" style="--ar:4 / 5"><img src="img/M1.webp" alt="Green crewneck sweatshirt with the white Leafspire wordmark on the left chest" width="800" height="1000" fetchpriority="high" decoding="async"></div>
-                            <div class="col2">
-                                <div class="ph leaf-b-sm" style="--ar:1 / 1"><img src="img/M2.webp" alt="Green silicone wristbands printed with the word CHANGEMAKER in white" width="400" height="400" fetchpriority="high" decoding="async"></div>
-                                <div class="ph leaf-a-sm" style="--ar:1 / 1"><img src="img/M3.webp" alt="Green canvas tote bag with the brown Leafspire tree emblem" width="400" height="400" fetchpriority="high" decoding="async"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 order-1 order-lg-2">
-                        <h1 id="merch-title">Wear your support.</h1>
-                        <p class="intro-copy">Leafspire merchandise is a way to carry the initiative with you, show your connection to our youth and community work, and help us keep it going.</p>
-                        <div class="btn-row">
-                            <a class="btn btn-primary" href="#collection">See the Collection</a>
-                            <a class="btn btn-outline-primary" href="#enquire">Make an Enquiry</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<!-- TITLE -->
+<section class="m-band forest" aria-labelledby="merch-title">
+ <div class="wrap">
+  <h1 id="merch-title">Wear your support.</h1>
+  <div>
+   <p class="m-intro">Leafspire merchandise is a way to carry the initiative with you, show your connection to our youth and community work, and help us keep it going.</p>
+   <div class="m-links"><a class="cta" href="#collection">See the collection<span class="arr" aria-hidden="true">&rarr;</span></a><a class="cta" href="#enquire">Make an enquiry<span class="arr" aria-hidden="true">&rarr;</span></a></div>
+  </div>
+ </div>
+</section>
 
-        <!-- HOW MERCHANDISE SUPPORTS LEAFSPIRE -->
-        <section class="sec-dark" aria-labelledby="purpose-title">
-            <div class="container">
-                <div class="row gy-4 align-items-end">
-                    <div class="col-lg-7">
-                        <h2 id="purpose-title" class="statement">Merchandise is one of the ways you can stand with Leafspire.</h2>
-                    </div>
-                    <div class="col-lg-5">
-                        <p>Leafspire is a youth-led initiative rooted in Kenya, working on environmental action, youth leadership and community wellbeing. We are not a clothing business.</p>
-                        <p>Read the <a class="text-link" href="blog.html">stories</a> and <a class="text-link" href="service.html">programmes</a> behind the name.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<!-- COLLECTION -->
+<section class="collection" id="collection" aria-labelledby="collection-title">
+ <div class="wrap">
+  <div class="coll-head">
+   <h2 id="collection-title" class="sec-h">The collection</h2>
+   <p>Seven designs, in Leafspire green with brown, white and cream details. Prices and sizes are not listed on this page, so please ask us about any item.</p>
+  </div>
+  <div class="items">
+   <article class="item">
+    <figure class="shot"><img src="img/M1.webp" alt="Green crewneck sweatshirt with the white Leafspire wordmark on the left chest" width="800" height="800" loading="lazy" decoding="async"></figure>
+    <div class="item-t">
+     <span class="code">M1</span>
+     <h3>Green Crewneck Sweatshirt</h3>
+     <p>A green long-sleeve pullover with a classic crewneck, for cooler days.</p>
+     <p class="detail">White Leafspire wordmark on the left chest</p>
+     <a class="cta" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20Green%20Crewneck%20Sweatshirt%20%28M1%29&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20Green%20Crewneck%20Sweatshirt%20%28M1%29.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Enquire<span class="visually-hidden"> about Green Crewneck Sweatshirt</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+   </article>
+   <article class="item">
+    <figure class="shot"><img src="img/M2.webp" alt="Green silicone wristbands printed with the word CHANGEMAKER in white" width="800" height="800" loading="lazy" decoding="async"></figure>
+    <div class="item-t">
+     <span class="code">M2</span>
+     <h3>Green Silicone Wristbands</h3>
+     <p>Simple green silicone wristbands that are easy to wear every day.</p>
+     <p class="detail">“CHANGEMAKER” printed in white</p>
+     <a class="cta" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20Green%20Silicone%20Wristbands%20%28M2%29&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20Green%20Silicone%20Wristbands%20%28M2%29.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Enquire<span class="visually-hidden"> about Green Silicone Wristbands</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+   </article>
+   <article class="item">
+    <figure class="shot"><img src="img/M3.webp" alt="Green canvas tote bag with the brown Leafspire tree emblem printed on the front" width="800" height="800" loading="lazy" decoding="async"></figure>
+    <div class="item-t">
+     <span class="code">M3</span>
+     <h3>Green Canvas Tote Bag</h3>
+     <p>A reusable green canvas tote bag for everyday carrying.</p>
+     <p class="detail">Brown Leafspire tree emblem printed large on the front</p>
+     <a class="cta" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20Green%20Canvas%20Tote%20Bag%20%28M3%29&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20Green%20Canvas%20Tote%20Bag%20%28M3%29.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Enquire<span class="visually-hidden"> about Green Canvas Tote Bag</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+   </article>
+   <article class="item">
+    <figure class="shot"><img src="img/M4.webp" alt="Green collared polo shirt with the white Leafspire wordmark on the left chest" width="800" height="800" loading="lazy" decoding="async"></figure>
+    <div class="item-t">
+     <span class="code">M4</span>
+     <h3>Green Polo Shirt</h3>
+     <p>A green short-sleeve collared polo shirt, smart enough for events and meetings.</p>
+     <p class="detail">White Leafspire wordmark on the left chest</p>
+     <a class="cta" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20Green%20Polo%20Shirt%20%28M4%29&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20Green%20Polo%20Shirt%20%28M4%29.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Enquire<span class="visually-hidden"> about Green Polo Shirt</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+   </article>
+   <article class="item">
+    <figure class="shot"><img src="img/M5.webp" alt="Green high-visibility hooded jacket with grey reflective stripes and the white Leafspire emblem and wordmark" width="800" height="800" loading="lazy" decoding="async"></figure>
+    <div class="item-t">
+     <span class="code">M5</span>
+     <h3>Green Reflective Hooded Jacket</h3>
+     <p>A high-visibility green hooded jacket for outdoor activity and community events.</p>
+     <p class="detail">Grey reflective stripes; white Leafspire tree emblem and wordmark on the front chest and back</p>
+     <a class="cta" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20Green%20Reflective%20Hooded%20Jacket%20%28M5%29&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20Green%20Reflective%20Hooded%20Jacket%20%28M5%29.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Enquire<span class="visually-hidden"> about Green Reflective Hooded Jacket</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+   </article>
+   <article class="item">
+    <figure class="shot"><img src="img/M6.webp" alt="Silicone wristbands in brown, white and cream featuring the word CHANGEMAKER" width="800" height="800" loading="lazy" decoding="async"></figure>
+    <div class="item-t">
+     <span class="code">M6</span>
+     <h3>Multi-Coloured Silicone Wristbands</h3>
+     <p>A set of silicone wristbands in a range of earthy, neutral colours.</p>
+     <p class="detail">Brown, white and cream, all marked “CHANGEMAKER”</p>
+     <a class="cta" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20Multi-Coloured%20Silicone%20Wristbands%20%28M6%29&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20Multi-Coloured%20Silicone%20Wristbands%20%28M6%29.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Enquire<span class="visually-hidden"> about Multi-Coloured Silicone Wristbands</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+   </article>
+   <article class="item">
+    <figure class="shot"><img src="img/M7.webp" alt="Green crewneck T-shirt with the white Leafspire emblem and wordmark on the left chest and a woven patch on the hem" width="800" height="800" loading="lazy" decoding="async"></figure>
+    <div class="item-t">
+     <span class="code">M7</span>
+     <h3>Green Round-Neck T-Shirt</h3>
+     <p>A green short-sleeve crewneck T-shirt for everyday wear.</p>
+     <p class="detail">White tree emblem and wordmark on the left chest, plus a small woven patch on the bottom hem</p>
+     <a class="cta" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20Green%20Round-Neck%20T-Shirt%20%28M7%29&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20Green%20Round-Neck%20T-Shirt%20%28M7%29.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Enquire<span class="visually-hidden"> about Green Round-Neck T-Shirt</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+   </article>
+   <aside class="enq" id="enquire" aria-labelledby="enquire-title">
+    <h2 id="enquire-title">Interested? Get in touch.</h2>
+    <p>If you would like to know more about any of the items, we would be glad to hear from you. Send us a message and we will reply personally.</p>
+    <a class="btn-yellow" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20General%20merchandise%20enquiry&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20General%20merchandise%20enquiry.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Email an Enquiry</a>
+    <a class="cta" href="contact.html">Contact page<span class="arr" aria-hidden="true">&rarr;</span></a>
+    <p class="alt">Or call <a href="tel:+254701114562">+254 701 114562</a> or write to <a href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a>.</p>
+   </aside>
+  </div>
+ </div>
+</section>
 
-        <section class="sec" aria-labelledby="ways-title">
-            <div class="container">
-                <h2 id="ways-title" class="h-section">Supporting us does not have to mean a donation</h2>
-                <div class="row ways gy-5 mt-2">
-                    <div class="col-lg-4"><h3>Carry the identity.</h3><p>Each piece features the Leafspire name or emblem, so you can wear or carry something that stands for what we do.</p></div>
-                    <div class="col-lg-4"><h3>Back the work.</h3><p>Your support helps us continue developing our youth and community development work.</p></div>
-                    <div class="col-lg-4"><h3>Show you belong.</h3><p>Merchandise is another way to show your connection to the initiative, alongside <a class="text-link" href="get-involved.html">getting involved</a> in other ways.</p></div>
-                </div>
-                <p class="mt-5 mb-0 lead-copy">Merchandise is not a tax-deductible donation. If you would rather give directly, you can <a class="text-link" href="donate.html">support Leafspire here</a>.</p>
-            </div>
-        </section>
+<!-- WHY MERCHANDISE -->
+<section class="why prose" aria-labelledby="purpose-title">
+ <div class="wrap">
+  <div>
+   <h2 id="purpose-title" class="sec-h">Merchandise is one of the ways you can stand with Leafspire.</h2>
+   <p>Leafspire is a youth-led initiative rooted in Kenya, working on environmental action, youth leadership and community wellbeing. We are not a clothing business.</p>
+   <p>Read the <a href="blog.html">stories</a> and <a href="service.html">programmes</a> behind the name.</p>
+  </div>
+  <div>
+   <h3>Supporting us does not have to mean a donation</h3>
+   <p><strong>Carry the identity.</strong> Each piece features the Leafspire name or emblem, so you can wear or carry something that stands for what we do.</p>
+   <p><strong>Back the work.</strong> Your support helps us continue developing our youth and community development work.</p>
+   <p><strong>Show you belong.</strong> Merchandise is another way to show your connection to the initiative, alongside <a href="get-involved.html">getting involved</a> in other ways.</p>
+   <p>Merchandise is not a tax-deductible donation. If you would rather give directly, you can <a href="donate.html">support Leafspire here</a>.</p>
+  </div>
+ </div>
+</section>
 
-        <!-- COLLECTION -->
-        <section class="sec sec-mist collection" id="collection" aria-labelledby="collection-title">
-            <div class="container">
-                <h2 id="collection-title" class="h-section">The collection</h2>
-                <p class="lead-copy mb-0">Seven designs, in Leafspire green with brown, white and cream details.</p>
-                <ul class="m-grid">
-                    <li>
-                        <figure class="m-card">
-                            <div class="ph leaf-a-sm"><img src="img/M1.webp" alt="Green crewneck sweatshirt with the white Leafspire wordmark on the left chest" width="800" height="800" loading="lazy" decoding="async"></div>
-                            <figcaption>
-                                <span class="code">M1</span>
-                                <h3>Green Crewneck Sweatshirt</h3>
-                                <p>A green long-sleeve pullover with a classic crewneck, for cooler days.</p>
-                                <p class="detail">White Leafspire wordmark on the left chest</p>
-                            </figcaption>
-                        </figure>
-                    </li>
-                    <li>
-                        <figure class="m-card">
-                            <div class="ph leaf-a-sm"><img src="img/M2.webp" alt="Green silicone wristbands printed with the word CHANGEMAKER in white" width="800" height="800" loading="lazy" decoding="async"></div>
-                            <figcaption>
-                                <span class="code">M2</span>
-                                <h3>Green Silicone Wristbands</h3>
-                                <p>Simple green silicone wristbands that are easy to wear every day.</p>
-                                <p class="detail">&ldquo;CHANGEMAKER&rdquo; printed in white</p>
-                            </figcaption>
-                        </figure>
-                    </li>
-                    <li>
-                        <figure class="m-card">
-                            <div class="ph leaf-a-sm"><img src="img/M3.webp" alt="Green canvas tote bag with the brown Leafspire tree emblem printed on the front" width="800" height="800" loading="lazy" decoding="async"></div>
-                            <figcaption>
-                                <span class="code">M3</span>
-                                <h3>Green Canvas Tote Bag</h3>
-                                <p>A reusable green canvas tote bag for everyday carrying.</p>
-                                <p class="detail">Brown Leafspire tree emblem printed large on the front</p>
-                            </figcaption>
-                        </figure>
-                    </li>
-                    <li>
-                        <figure class="m-card">
-                            <div class="ph leaf-a-sm"><img src="img/M4.webp" alt="Green collared polo shirt with the white Leafspire wordmark on the left chest" width="800" height="800" loading="lazy" decoding="async"></div>
-                            <figcaption>
-                                <span class="code">M4</span>
-                                <h3>Green Polo Shirt</h3>
-                                <p>A green short-sleeve collared polo shirt, smart enough for events and meetings.</p>
-                                <p class="detail">White Leafspire wordmark on the left chest</p>
-                            </figcaption>
-                        </figure>
-                    </li>
-                    <li>
-                        <figure class="m-card">
-                            <div class="ph leaf-a-sm"><img src="img/M5.webp" alt="Green high-visibility hooded jacket with grey reflective stripes and the white Leafspire emblem and wordmark" width="800" height="800" loading="lazy" decoding="async"></div>
-                            <figcaption>
-                                <span class="code">M5</span>
-                                <h3>Green Reflective Hooded Jacket</h3>
-                                <p>A high-visibility green hooded jacket for outdoor activity and community events.</p>
-                                <p class="detail">Grey reflective stripes; white Leafspire tree emblem and wordmark on the front chest and back</p>
-                            </figcaption>
-                        </figure>
-                    </li>
-                    <li>
-                        <figure class="m-card">
-                            <div class="ph leaf-a-sm"><img src="img/M6.webp" alt="Silicone wristbands in brown, white and cream featuring the word CHANGEMAKER" width="800" height="800" loading="lazy" decoding="async"></div>
-                            <figcaption>
-                                <span class="code">M6</span>
-                                <h3>Multi-Coloured Silicone Wristbands</h3>
-                                <p>A set of silicone wristbands in a range of earthy, neutral colours.</p>
-                                <p class="detail">Brown, white and cream, all marked &ldquo;CHANGEMAKER&rdquo;</p>
-                            </figcaption>
-                        </figure>
-                    </li>
-                    <li>
-                        <figure class="m-card">
-                            <div class="ph leaf-a-sm"><img src="img/M7.webp" alt="Green crewneck T-shirt with the white Leafspire emblem and wordmark on the left chest and a woven patch on the hem" width="800" height="800" loading="lazy" decoding="async"></div>
-                            <figcaption>
-                                <span class="code">M7</span>
-                                <h3>Green Round-Neck T-Shirt</h3>
-                                <p>A green short-sleeve crewneck T-shirt for everyday wear.</p>
-                                <p class="detail">White tree emblem and wordmark on the left chest, plus a small woven patch on the bottom hem</p>
-                            </figcaption>
-                        </figure>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- FUTURE IDEAS -->
-        <section class="growing" aria-labelledby="growing-title">
-            <div class="container">
-                <h2 id="growing-title">The collection will grow.</h2>
-                <p class="lead-copy">We are exploring and developing more items to add over time. These are ideas we are working towards, and are not available yet:</p>
-                <ul class="idea-list" aria-label="Merchandise ideas in development">
-                    <li>Books</li><li>Pens</li><li>Cups</li><li>Mugs</li><li>Other branded everyday items</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- ENQUIRE -->
-        <section class="enquire" id="enquire" aria-labelledby="enquire-title">
-            <div class="container">
-                <div class="row gy-4 align-items-center">
-                    <div class="col-lg-5"><h2 id="enquire-title">Interested? Get in touch.</h2></div>
-                    <div class="col-lg-7">
-                        <p>If you would like to know more about any of the items, we would be glad to hear from you. Send us a message and we will reply personally.</p>
-                        <div class="btn-row">
-                            <a class="btn btn-sun" href="mailto:leafspirefoundation@gmail.com?subject=Merchandise%20interest%3A%20General%20merchandise%20enquiry&amp;body=Hello%20Leafspire%2C%0A%0AI%20am%20interested%20in%3A%20General%20merchandise%20enquiry.%0ASize%20/%20quantity%20%28if%20known%29%3A%20%0AFor%20personal%20use%20or%20as%20a%20gift%3A%20%0A%0AMy%20name%3A%20%0ABest%20email%20or%20phone%3A%20%0A%0AI%20understand%20this%20is%20an%20expression%20of%20interest%2C%20not%20a%20confirmed%20order.">Email an Enquiry</a>
-                            <a class="btn btn-outline-light" href="contact.html">Contact Page</a>
-                        </div>
-                        <p class="alt">Or call <a href="tel:+254701114562">+254 701 114562</a> or write to <a href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a>.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<!-- NOT AVAILABLE YET -->
+<section class="grow yellow" aria-labelledby="growing-title">
+ <div class="wrap">
+  <h2 id="growing-title" class="sec-h">The collection will grow.</h2>
+  <div>
+   <p>We are exploring and developing more items to add over time. These are ideas we are working towards, and are not available yet:</p>
+   <ul class="ideas" aria-label="Merchandise ideas in development"><li>Books</li><li>Pens</li><li>Cups</li><li>Mugs</li><li>Other branded everyday items</li></ul>
+  </div>
+ </div>
+</section>
 
     </main>
 
+    <!-- Footer Start (identical to index.html) -->
+    <!-- Footer Start -->
     <footer class="site-footer">
         <div class="container">
             <div class="row g-5">
@@ -546,7 +368,6 @@
                     <a class="footer-logo-link" href="index.html">
                         <img class="footer-logo" src="img/oh1.png" alt="Leafspire logo">
                     </a>
-                    <p class="footer-tagline">Growing People. Greening Communities.</p>
                     <div class="footer-social">
                         <a href="https://x.com/Leafspire" aria-label="Leafspire on X"><i class="fab fa-twitter"></i></a>
                         <a href="https://www.facebook.com/profile.php?id=61590070211326" aria-label="Leafspire on Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -618,7 +439,7 @@
     <!-- Back to Top -->
     <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
-    
+    <!-- JavaScript Libraries (unchanged) -->
     <!-- JavaScript Libraries (unchanged) -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -629,8 +450,22 @@
     <script src="lib/parallax/parallax.min.js"></script>
     <script src="js/main.js"></script>
 
-    
     <script>
+        /* ===== NAV: transparent over the hero, frosted glass once scrolled ===== */
+        (function () {
+            var header = document.querySelector('header.fixed-top');
+            if (!header) return;
+            function update() { header.classList.toggle('is-scrolled', window.scrollY > 24); }
+            update();
+            window.addEventListener('scroll', update, { passive: true });
+            var menu = document.getElementById('navbarCollapse');
+            if (menu) {
+                menu.addEventListener('show.bs.collapse', function () { header.classList.add('menu-open'); });
+                menu.addEventListener('hidden.bs.collapse', function () { header.classList.remove('menu-open'); });
+            }
+        })();
+
+        /* ===== BACK TO TOP ===== */
         window.addEventListener('scroll', function () {
             var btn = document.querySelector('.back-to-top');
             if (!btn) return;
@@ -660,7 +495,7 @@
         function closePopup() {
             popup.style.display = "none";
         }
-    
+
     </script>
 </body>
 </html>
