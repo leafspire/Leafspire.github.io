@@ -7,18 +7,11 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="description" content="Answers to common questions about Leafspire, a youth-led social impact initiative in Kenya: programmes, volunteering, donations, merchandise, LeafQuest and safeguarding.">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#1b4332">
+    <meta name="theme-color" content="#17402c">
 
-    <!--
-        SEO PLACEHOLDER: SITE URL
-        As on the homepage, no published GitHub Pages address exists in the supplied files, so the same placeholder is used.
-        Find and replace this exact text everywhere in this file (canonical, Open Graph, Twitter, JSON-LD):
-            https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/
-        Keep the trailing slash. Do NOT publish with the placeholder in place.
-    -->
+    <!-- SEO PLACEHOLDER: same site URL placeholder as index.html. Replace it there and here. -->
     <link rel="canonical" href="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/faqs.html">
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Leafspire">
     <meta property="og:locale" content="en_GB">
@@ -27,8 +20,6 @@
     <meta property="og:url" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/faqs.html">
     <meta property="og:image" content="https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/img/carousel-1.png">
     <meta property="og:image:alt" content="Young leaders from the Leafspire community">
-
-    <!-- Twitter / X card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@Leafspire">
     <meta name="twitter:title" content="Frequently Asked Questions | Leafspire: Youth-Led Social Impact in Kenya">
@@ -39,7 +30,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500&display=swap" rel="stylesheet">
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
@@ -50,9 +41,8 @@
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
 
-    <!-- Structured data: WebPage and breadcrumb only. FAQPage markup is deliberately omitted (see delivery notes): Google now limits FAQ rich results to well-known government and health sites. -->
     <script type="application/ld+json">
-    {
+{
         "@context": "https://schema.org",
         "@graph": [
             {
@@ -81,283 +71,157 @@
     <script>document.documentElement.classList.add('js');</script>
 
     <style>
-        /* ===== DESIGN TOKENS (existing greens preserved; sun and water added as supporting colours) ===== */
-        :root {
-            --green-deep:   #1b4332;
-            --green-mid:    #2d6a4f;
-            --green-main:   #40916c;
-            --green-soft:   #52b788;
-            --green-light:  #b7e4c7;
-            --green-pale:   #d8f3dc;
-            --green-mist:   #f0faf3;
-            --white:        #ffffff;
-            --dark:         #0d1b12;
-            --text-body:    #34453a;
-            --text-muted:   #5a6e61;
-            --sun:          #f0b429;
-            --sun-bright:   #ffc94d;
-            --water:        #4f9fb8;
+:root{--forest:#17402c;--forest-deep:#0f2f20;--yellow:#FFEA95;--white:#fff;--ink:#1d2f25;--muted:#475a4f;
+--font-display:'Sharp Grotesk','Plus Jakarta Sans','Inter',sans-serif;--font-body:'Inter','DM Sans',sans-serif;
+--sec:clamp(4.5rem,9vw,8rem);--leaf:clamp(24px,3.6vw,52px);--gut:clamp(1.25rem,5vw,3rem)}
+html{scroll-padding-top:6rem}@media(min-width:992px){html{scroll-padding-top:9rem}}
+*,*::before,*::after{box-sizing:border-box}
+body{font-family:var(--font-body);color:var(--ink);background:#fff;font-size:1.0625rem;line-height:1.65;letter-spacing:-.01em;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+.forest a:focus-visible,.site-footer a:focus-visible,.site-footer input:focus-visible,.site-footer button:focus-visible,.stories a:focus-visible{outline-color:var(--yellow)}
+.skip-link:focus{position:fixed;top:8px;left:8px;z-index:10000;background:#fff;color:var(--forest);padding:.6rem 1rem}
+#spinner{z-index:9999}.spinner-grow.text-primary{color:var(--forest)!important}
+/* type */
+h1,h2,h3{font-family:var(--font-display);font-weight:500;color:inherit;overflow-wrap:break-word;text-wrap:balance;margin:0}
+.cta{display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:600;letter-spacing:-.01em;line-height:1.4;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:rgba(23,64,44,.3);transition:text-decoration-color .25s,color .25s}
+.cta .arr{display:inline-block;transition:transform .25s}
+.cta:hover .arr,.cta:focus-visible .arr{transform:translateX(6px)}
+.cta:hover{color:inherit;text-decoration-color:currentColor}
+.forest .cta{color:#fff;text-decoration-color:var(--yellow)}.forest .cta:hover{color:var(--yellow)}
+/* header (behaviour unchanged) */
+.navbar{background:transparent!important;box-shadow:none;border-bottom:1px solid transparent;padding:.3rem 2rem;-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);transition:background-color .4s ease,border-color .4s ease,box-shadow .4s ease,-webkit-backdrop-filter .4s ease,backdrop-filter .4s ease}
+/* pinned: the template script nudges .fixed-top upward on scroll (it hid the old top bar); keep it locked at the top edge */
+header.fixed-top{position:fixed!important;top:0!important;left:0;right:0;width:100%;transform:none!important;z-index:1030}
+/* scrolled (or mobile menu open): frosted glass */
+header.is-scrolled .navbar,header.menu-open .navbar{background:rgba(255,255,255,.74)!important;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-bottom-color:rgba(23,64,44,.1);box-shadow:0 4px 20px rgba(15,47,32,.05)}
+/* top of page: blend into the hero, so logo and links go light */
+header:not(.is-scrolled):not(.menu-open) .navbar-logo-img{filter:brightness(0) invert(1)}
+header:not(.is-scrolled):not(.menu-open) .nav-link:not(.nav-donate){color:#fff!important}
+header:not(.is-scrolled):not(.menu-open) .navbar-toggler{border-color:rgba(255,255,255,.55)!important}
+header:not(.is-scrolled):not(.menu-open) .navbar-toggler-icon{filter:none}
+.navbar-logo-img,.nav-link,.navbar-toggler-icon{transition:filter .4s ease,color .25s}
+@media(prefers-reduced-motion:reduce){.navbar,.navbar-logo-img{transition:none}}
+.navbar-brand{padding:0}.navbar-logo-img{height:auto;max-height:90px;width:auto;max-width:320px;object-fit:contain;display:block}
+.nav-link{color:var(--forest)!important;font-weight:500;font-size:.95rem;padding:1.5rem .9rem!important;transition:color .25s}
+.nav-link:hover,.nav-link:focus{color:#000!important;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
+.nav-link.nav-donate{background:var(--forest);color:var(--yellow)!important;padding:.6rem 1.6rem!important;margin-left:1rem;border-radius:999px;border:1.5px solid rgba(255,255,255,.6);text-decoration:none}
+.nav-link.nav-donate:hover{background:var(--forest-deep);border-color:rgba(255,255,255,.85)}
+.nav-link.nav-donate:focus,.nav-link.nav-donate:focus-visible{outline:2px solid rgba(255,255,255,.7);outline-offset:2px;text-decoration:none}
+.navbar-toggler{border-color:rgba(23,64,44,.3)!important}.navbar-toggler-icon{filter:invert(1) brightness(.35) sepia(1) hue-rotate(90deg) saturate(1.5)}
+@media(max-width:991.98px){.navbar{padding:.4rem 1rem}.nav-link{padding:.6rem 1rem!important}.nav-link.nav-donate{display:inline-block;margin:.5rem 0 .5rem 1rem}}
+@media(max-width:1199.98px){.navbar>.navbar-brand{min-width:0;flex:0 1 auto;margin-right:1rem}.navbar-logo-img{max-width:100%}.navbar-toggler{flex:none;margin-left:auto}}
+@media(max-width:575.98px){.navbar{padding:.35rem .5rem}.navbar>.navbar-brand{flex:1 1 0;margin-left:.75rem!important}.navbar-toggler{margin-right:.75rem!important}.navbar-logo-img{max-height:56px}}
+/* footer */
+.site-footer{background:var(--forest-deep);color:rgba(255,255,255,.7);padding-top:clamp(3.5rem,6vw,5rem);position:relative;overflow-x:clip}
+.row{--bs-gutter-x:1.5rem}
+.footer-logo-link{display:inline-block;margin-bottom:1.25rem;line-height:0}.footer-logo{height:56px;width:auto;max-width:100%}
+.footer-heading{font-family:var(--font-display);font-weight:500;font-size:1rem;letter-spacing:-.02em;color:#fff;margin-bottom:1rem}
+.site-footer p{font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.72);margin-bottom:.55rem}
+.site-footer p.contact-line{font-size:.85rem;margin-bottom:.55rem}
+.site-footer a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .25s}.site-footer a:hover{color:var(--yellow)}
+.footer-links{list-style:none;padding:0;margin:0;columns:2;column-gap:1.5rem}.footer-links li{margin-bottom:.3rem;font-size:.85rem;line-height:1.45;break-inside:avoid}
+.footer-social{display:flex;gap:.5rem}.footer-social a{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,234,149,.4);border-radius:2px;color:var(--yellow)}
+.footer-social a:hover{background:var(--yellow);color:var(--forest)}
+.contact-line{display:flex;align-items:flex-start;gap:.7rem;margin-bottom:.7rem}.contact-line i{flex:0 0 1.25rem;text-align:center;color:var(--yellow);line-height:inherit}.contact-line a{min-width:0;overflow-wrap:anywhere}
+.subscribe-field{display:flex;flex-wrap:wrap;gap:.6rem;max-width:420px}
+.subscribe-field .form-control{flex:1 1 13rem;min-width:0;height:3rem;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important;border-radius:2px;font-size:.85rem}
+.subscribe-field .form-control::placeholder{color:rgba(255,255,255,.6);font-size:.75rem}.subscribe-field .form-control:focus{border-color:var(--yellow)!important;box-shadow:none}
+.subscribe-field .btn{height:3rem;padding:0 1.4rem;background:var(--yellow);border-color:var(--yellow);color:var(--forest);font-weight:600;font-size:.85rem;border-radius:2px}
+.subscribe-field .btn:hover{background:#fff;border-color:#fff;color:var(--forest)}
+.footer-note{font-size:.75rem;color:rgba(255,255,255,.6);display:block;margin-top:.7rem}
+.footer-bottom{background:rgba(0,0,0,.22);margin-top:3.5rem;padding:1rem 0;font-size:.72rem;color:rgba(255,255,255,.6)}.footer-bottom a{color:var(--yellow)}
+@media(max-width:991.98px){.footer-social a{width:44px;height:44px}.footer-links a,.site-footer .contact-line a{display:inline-block;padding:.45rem 0}}
+.back-to-top{position:fixed;right:1.25rem;bottom:1.25rem;display:none;width:46px;height:46px;line-height:46px;text-align:center;align-items:center;justify-content:center;background:var(--yellow)!important;color:var(--forest)!important;border:0!important;border-radius:2px!important;z-index:99;padding:0}
+.leafspire-popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);justify-content:center;align-items:center;z-index:9999}
+.leafspire-popup-card{background:#fff;padding:30px;border-radius:4px;text-align:center;width:90%;max-width:420px}.leafspire-icon{font-size:42px;margin-bottom:10px}
+.leafspire-popup-card h3{color:var(--forest);font-size:1.4rem}.leafspire-popup-card p{font-size:14px;color:#444}
+.leafspire-btn{margin-top:15px;padding:10px 20px;border:none;background:var(--forest);color:var(--yellow);border-radius:2px;cursor:pointer}
 
-            --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
-            --font-body:    'Figtree', 'Segoe UI', system-ui, sans-serif;
+/* ===== shared by the four redesigned pages ===== */
+.nav-link[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:8px}
+main{display:block}
+.band{background:var(--forest);color:#fff;padding:7.25rem 0 2.25rem}
+@media(min-width:1200px){.band{padding:8.5rem 0 2.75rem}}
+@media(max-width:575.98px){.band{padding:5.9rem 0 1.75rem}}
+.band h1{font-size:clamp(2rem,3.4vw,2.75rem);letter-spacing:-.04em;line-height:1.05;color:#fff}
+.band .lede{margin:0;max-width:34rem;font-size:1.0625rem;color:rgba(255,255,255,.82)}
+.band a:focus-visible,.band button:focus-visible,.band input:focus-visible{outline-color:var(--yellow)}
+.leaf{display:inline-block;width:.8rem;height:.8rem;background:var(--yellow);border-radius:0 100% 0 100%}
+.text-link{color:var(--forest);font-weight:600;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:4px;transition:text-decoration-color .25s,color .25s}
+.text-link:hover,.text-link:focus-visible{color:#000;text-decoration-color:var(--forest)}
+.btn-forest{display:inline-block;background:var(--forest);color:var(--yellow);font-weight:600;font-size:.95rem;letter-spacing:-.01em;padding:.8rem 1.5rem;border-radius:2px;text-decoration:none;border:1.5px solid var(--forest);transition:background-color .25s,color .25s}
+.btn-forest:hover,.btn-forest:focus-visible{background:var(--forest-deep);color:#fff}
+.btn-line{display:inline-block;background:transparent;color:var(--forest);font-weight:600;font-size:.95rem;letter-spacing:-.01em;padding:.8rem 1.5rem;border-radius:2px;text-decoration:none;border:1.5px solid var(--forest);transition:background-color .25s,color .25s}
+.btn-line:hover,.btn-line:focus-visible{background:var(--forest);color:var(--yellow)}
 
-            /* The leaf corner: two opposite corners rounded, two square. Used on photographs and one panel as a recurring identity motif. */
-            --leaf:    clamp(48px, 9vw, 130px);
-            --leaf-sm: clamp(28px, 5vw, 64px);
+.faq-band .wrap2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.25rem 4rem;align-items:end}
+.faq-band .lede{margin-top:.9rem}
+@media(max-width:991.98px){.faq-band .wrap2{grid-template-columns:1fr}}
+.faq-search label{display:block;font-size:.85rem;font-weight:500;margin-bottom:.4rem;color:rgba(255,255,255,.85)}
+.faq-search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.faq-search-field{position:relative;flex:1 1 14rem}
+.faq-search-field input{width:100%;height:3rem;padding:0 2.5rem 0 1rem;border:1px solid rgba(255,255,255,.4);border-radius:2px;background:rgba(255,255,255,.1);color:#fff;font-size:1rem}
+.faq-search-field input::placeholder{color:rgba(255,255,255,.65)}
+.faq-search-field input:focus{border-color:var(--yellow);outline:0;background:rgba(255,255,255,.16)}
+.faq-search-clear{position:absolute;right:.35rem;top:50%;transform:translateY(-50%);width:2.25rem;height:2.25rem;border:0;background:transparent;color:#fff;font-size:1.4rem;cursor:pointer}
+.faq-search-clear[hidden]{display:none}
+.faq-search .btn{height:3rem;padding:0 1.4rem;background:var(--yellow);border:1px solid var(--yellow);color:var(--forest);font-weight:600;font-size:.9rem;border-radius:2px}
+.faq-search .btn:hover{background:#fff;border-color:#fff;color:var(--forest)}
+.faq-result-status{margin:.6rem 0 0;font-size:.85rem;color:rgba(255,255,255,.8)}
+.faq-body{padding:clamp(2rem,4vw,3rem) 0 clamp(3rem,6vw,5rem)}
+.faq-layout{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:2rem clamp(2rem,6vw,5rem);align-items:start}
+.faq-layout>*{min-width:0}
+.faq-index{position:sticky;top:8rem}
+.faq-index h2{font-size:1rem;letter-spacing:-.02em;margin-bottom:.75rem;color:var(--forest)}
+.faq-index ul{list-style:none;margin:0;padding:0;border-left:2px solid rgba(23,64,44,.15)}
+.faq-index a{display:flex;justify-content:space-between;gap:.75rem;padding:.4rem .75rem;margin-left:-2px;border-left:2px solid transparent;font-size:.9rem;line-height:1.35;color:var(--muted);text-decoration:none;transition:color .2s,border-color .2s}
+.faq-index a:hover,.faq-index a[aria-current="true"]{color:var(--forest);border-left-color:var(--forest)}
+.idx-count{font-size:.8rem;opacity:.7}
+.faq-toolbar{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;padding-bottom:.9rem;border-bottom:2px solid var(--forest);font-size:.9rem;color:var(--muted)}
+.faq-toolbar p{margin:0}
+.faq-toggle-all{background:none;border:0;padding:0;cursor:pointer;font-size:.9rem}
+.faq-noresult{padding:1.5rem 0}.faq-noresult[hidden]{display:none}.faq-noresult p{margin:0}
+.faq-cat{padding-top:2.25rem;scroll-margin-top:7rem}
+.faq-cat[hidden],.faq-item[hidden]{display:none}
+.cat-head h2{font-size:clamp(1.35rem,2vw,1.6rem);letter-spacing:-.04em;color:var(--forest)}
+.cat-head p{margin:.25rem 0 .75rem;font-size:.92rem;color:var(--muted);max-width:36rem}
+.faq-item{border-top:1px solid rgba(23,64,44,.2);scroll-margin-top:7rem}
+.faq-item:last-child{border-bottom:1px solid rgba(23,64,44,.2)}
+.faq-q{margin:0;font-family:var(--font-body);font-size:1rem}
+.faq-trigger{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:1.25rem;padding:1.05rem .25rem;cursor:pointer;font-weight:500;font-size:1.05rem;line-height:1.4;color:var(--ink);transition:background-color .2s}
+.faq-trigger:hover{background:rgba(255,234,149,.3)}
+.faq-trigger:focus-visible{outline:3px solid var(--forest);outline-offset:-3px}
+.faq-icon{position:relative;flex:none;width:.9rem;height:.9rem}
+.faq-icon::before,.faq-icon::after{content:"";position:absolute;background:var(--forest);left:0;top:50%;width:100%;height:2px;margin-top:-1px;transition:transform .25s}
+.faq-icon::after{transform:rotate(90deg)}
+.faq-trigger[aria-expanded="true"] .faq-icon::after{transform:rotate(0)}
+.faq-panel[hidden]{display:none}
+.faq-panel:not([hidden]){animation:faqIn .25s ease-out}
+@keyframes faqIn{from{opacity:0;transform:translateY(-4px)}}
+.faq-answer{padding:0 2.5rem 1.25rem .25rem;max-width:44rem}
+.faq-answer p{margin:0 0 .85rem}.faq-answer p:last-child{margin-bottom:0}
+.faq-answer ul{margin:0 0 .85rem;padding-left:1.2rem}.faq-answer li{margin-bottom:.4rem}
+.faq-status{display:inline-flex;align-items:center;gap:.5rem;padding:.2rem .7rem;background:var(--yellow);color:var(--forest);font-weight:600;font-size:.82rem;border-radius:2px}
+.faq-status::before{content:"";width:.6rem;height:.6rem;background:var(--forest);border-radius:0 100% 0 100%}
+.ask{background:var(--yellow);color:var(--forest);padding:clamp(2.25rem,4.5vw,3.25rem) 0}
+.ask .row2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.5rem 3rem}
+.ask h2{font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.04em;margin-bottom:.4rem}
+.ask p{margin:0;max-width:32rem}
+.ask .contact-line{margin:0 0 .4rem;color:var(--forest)}.ask .contact-line a{color:var(--forest);font-weight:600}.ask .contact-line i{color:var(--forest)}
+.ask .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.9rem}
+@media(max-width:991.98px){
+ .faq-layout{grid-template-columns:minmax(0,1fr)}
+ .faq-index{position:static}
+ .faq-index ul{display:flex;gap:.5rem;overflow-x:auto;border-left:0;padding-bottom:.5rem;scrollbar-width:thin}
+ .faq-index li{flex:none}
+ .faq-index a{margin:0;border:1px solid rgba(23,64,44,.25);border-radius:999px;padding:.4rem .9rem;white-space:nowrap}
+ .faq-index a:hover,.faq-index a[aria-current="true"]{background:var(--forest);color:var(--yellow);border-color:var(--forest)}
+ .idx-count{display:none}
+}
+@media(max-width:575.98px){.faq-answer{padding-right:.25rem}}
 
-            --transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, opacity 0.25s ease;
-        }
-
-        *, *::before, *::after { box-sizing: border-box; }
-
-        body {
-            font-family: var(--font-body);
-            color: var(--text-body);
-            background: #ffffff;
-            font-size: 1.05rem;
-            line-height: 1.7;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        h1, h2, h3, h4, h5 {
-            text-wrap: balance;
-            font-family: var(--font-display);
-            color: var(--dark);
-            line-height: 1.12;
-            letter-spacing: -0.015em;
-            font-weight: 700;
-        }
-
-        ::selection      { background: #cfeedb; color: #0d1b12; }
-        ::-moz-selection { background: #cfeedb; color: #0d1b12; }
-
-        /* Keyboard focus: green on light sections, gold on dark ones */
-        a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--green-main); outline-offset: 3px; }
-        .hero-wrap a:focus-visible, .mission-band a:focus-visible, .stories-section a:focus-visible,
-        .donate-section a:focus-visible, .site-footer a:focus-visible, .site-footer input:focus-visible,
-        .site-footer button:focus-visible { outline-color: var(--sun); }
-
-        .skip-link:focus {
-            position: fixed; top: 8px; left: 8px; z-index: 10000;
-            background: #fff; color: var(--green-deep); padding: 0.6rem 1rem;
-        }
-
-                /* ===== BUTTONS ===== */
-        .btn { border-radius: 3px; font-weight: 600; letter-spacing: 0.01em; padding: 0.75rem 1.5rem; transition: var(--transition); }
-        .btn-primary { background-color: var(--green-mid); border-color: var(--green-mid); color: #fff; }
-        .btn-primary:hover, .btn-primary:focus { background-color: var(--green-deep); border-color: var(--green-deep); color: #fff; }
-        .btn-outline-primary { border-color: var(--green-mid); color: var(--green-mid); }
-        .btn-outline-primary:hover, .btn-outline-primary:focus { background-color: var(--green-mid); border-color: var(--green-mid); color: #fff; }
-        .btn-outline-light { border-color: rgba(255,255,255,0.7); }
-        .btn-outline-light:hover, .btn-outline-light:focus { background-color: #fff; color: var(--green-deep); }
-        .btn-sun { background: var(--sun); border: 1px solid var(--sun); color: #16281d; }
-        .btn-sun:hover, .btn-sun:focus { background: var(--sun-bright); border-color: var(--sun-bright); color: #16281d; }
-        .btn-row { display: flex; flex-wrap: wrap; gap: 0.9rem; }
-
-        .text-link { color: var(--green-mid); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(45,106,79,0.35); text-underline-offset: 4px; transition: var(--transition); }
-        .text-link:hover, .text-link:focus { color: var(--green-deep); text-decoration-color: currentColor; }
-
-        #spinner { z-index: 9999; }
-        .spinner-grow.text-primary { color: var(--green-main) !important; }
-        .text-primary { color: var(--green-main) !important; }
-
-                /* ===== TOP BAR + NAVBAR (unchanged in behaviour) ===== */
-        .top-bar { background: var(--green-deep); padding: 8px 0; font-size: 0.82rem; letter-spacing: 0.02em; }
-        .top-bar a { color: rgba(255,255,255,0.65); transition: var(--transition); }
-        .top-bar a:hover, .top-bar a:focus { color: var(--green-light); }
-
-        .navbar { background: #ffffff !important; box-shadow: 0 2px 14px rgba(27,67,50,0.07); padding: 0.3rem 2rem; }
-        .navbar-brand { padding-top: 0; padding-bottom: 0; }
-        .navbar-logo-img { height: auto; max-height: 108px; width: auto; max-width: 420px; object-fit: contain; display: block; }
-        .nav-link { color: var(--green-deep) !important; font-weight: 500; font-size: 0.95rem; padding: 1.5rem 0.9rem !important; transition: var(--transition); }
-        .nav-link:hover, .nav-link:focus { color: var(--green-main) !important; }
-        .nav-link.nav-donate { background: var(--green-mid); color: #fff !important; padding: 0.6rem 1.5rem !important; margin-left: 1rem; border-radius: 3px; }
-        .nav-link.nav-donate:hover, .nav-link.nav-donate:focus { background: var(--green-deep); color: #fff !important; }
-        .navbar-toggler { border-color: rgba(27,67,50,0.25) !important; }
-        .navbar-toggler-icon { filter: invert(1) brightness(0.35) sepia(1) hue-rotate(90deg) saturate(1.5); }
-
-                /* ===== SHARED SECTION STYLES ===== */
-        .sec { padding: 7rem 0; }
-        .sec-mist { background: var(--green-mist); }
-        .h-section { font-size: clamp(2rem, 4vw, 3.2rem); margin: 0 0 1.4rem; }
-        .lead-copy { font-size: 1.08rem; line-height: 1.75; color: var(--text-body); max-width: 38rem; }
-
-                /* ===== DONATE ===== */
-        .donate-section { background: var(--green-mid); color: #fff; padding: 6.5rem 0; }
-        .donate-section h2 { color: #fff; font-size: clamp(2.2rem, 4.8vw, 3.9rem); margin: 0; }
-        .donate-section p { color: rgba(255,255,255,0.92); font-size: 1.12rem; line-height: 1.75; max-width: 34rem; margin: 0 0 1.75rem; }
-
-                /* ===== FOOTER ===== */
-        .site-footer { background: var(--dark); color: rgba(255,255,255,0.65); padding-top: 4.5rem; }
-        /* Logo: the old white panel (background + padding + radius) is removed so the logo sits directly on the dark footer */
-        .footer-logo-link { display: inline-block; background: none; padding: 0; border-radius: 0; margin-bottom: 1.1rem; line-height: 0; }
-        .footer-logo { height: 56px; width: auto; max-width: 100%; display: block; background: none; }
-        .footer-tagline { color: rgba(255,255,255,0.85); font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; margin-bottom: 1.25rem; line-height: 1.35; }
-        .footer-heading { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.95); margin-bottom: 1.25rem; letter-spacing: 0; }
-        .site-footer p { font-size: 0.95rem; color: rgba(255,255,255,0.65); margin-bottom: 0.6rem; }
-        .site-footer a { color: rgba(255,255,255,0.72); text-decoration: none; transition: var(--transition); }
-        .site-footer a:hover, .site-footer a:focus { color: var(--green-light); }
-        .footer-links { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1.5rem; }
-        .footer-links li { margin-bottom: 0.45rem; font-size: 0.95rem; break-inside: avoid; }
-        .footer-social { display: flex; gap: 0.5rem; }
-        .footer-social a { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(82,183,136,0.3); border-radius: 3px; font-size: 0.8rem; color: var(--green-light); }
-        .footer-social a:hover, .footer-social a:focus { background: var(--green-main); border-color: var(--green-main); color: #fff; }
-
-        /* Contact lines: icon and text sit in a flex row, so a long email address wraps beside the icon instead of running under it */
-        .contact-line { display: flex; align-items: flex-start; gap: 0.7rem; margin-bottom: 0.7rem; font-size: 0.95rem; line-height: 1.6; color: rgba(255,255,255,0.72); }
-        .contact-line i { flex: 0 0 1.25rem; width: 1.25rem; text-align: center; line-height: inherit; color: var(--green-soft); }
-        .contact-line a { min-width: 0; overflow-wrap: anywhere; }
-
-        /* Subscribe form: input and button share a flex row, so nothing is positioned on top of anything else */
-        .subscribe-field { display: flex; flex-wrap: wrap; gap: 0.6rem; max-width: 420px; }
-        .subscribe-field .form-control {
-            flex: 1 1 13rem; min-width: 0; height: 3rem; padding: 0.5rem 1rem;
-            background: rgba(255,255,255,0.07) !important; border: 1px solid rgba(82,183,136,0.3) !important;
-            color: #fff !important; border-radius: 3px; font-size: 0.95rem;
-        }
-        .subscribe-field .form-control::placeholder { color: rgba(255,255,255,0.55); }
-        .subscribe-field .form-control:focus { border-color: var(--green-soft) !important; box-shadow: 0 0 0 3px rgba(82,183,136,0.2); }
-        .subscribe-field .btn { flex: 0 0 auto; height: 3rem; padding: 0 1.4rem; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; }
-        .footer-note { font-size: 0.85rem; color: rgba(255,255,255,0.55); display: block; margin-top: 0.7rem; }
-        .footer-bottom { background: rgba(0,0,0,0.25); margin-top: 3.5rem; padding: 1.25rem 0; font-size: 0.85rem; color: rgba(255,255,255,0.55); }
-        .footer-bottom a { color: var(--green-light); }
-        .footer-bottom a:hover, .footer-bottom a:focus { color: #fff; }
-
-                /* ===== BACK TO TOP ===== */
-        .back-to-top { background: var(--green-mid) !important; border: none !important; border-radius: 4px !important; width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; }
-        .back-to-top:hover { background: var(--green-deep) !important; }
-
-                /* ===== NEWSLETTER POPUP (existing behaviour) ===== */
-        .leafspire-popup { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; z-index: 9999; }
-        .leafspire-popup-card { background: #fff; padding: 30px; border-radius: 6px; text-align: center; width: 90%; max-width: 420px; }
-        .leafspire-icon { font-size: 42px; margin-bottom: 10px; }
-        .leafspire-popup-card h3 { color: #1f6f4a; font-family: var(--font-body); font-size: 1.4rem; }
-        .leafspire-popup-card p { font-size: 14px; color: #444; }
-        .leafspire-btn { margin-top: 15px; padding: 10px 20px; border: none; background: #1f6f4a; color: white; border-radius: 3px; cursor: pointer; }
-
-        /* ===== FAQ PAGE ===== */
-        [hidden] { display: none !important; }
-        .skip-link:focus { position: fixed; top: 8px; left: 8px; z-index: 10000; background: #fff; color: var(--green-deep); padding: 0.6rem 1rem; }
-        .faq-hero a:focus-visible, .faq-hero input:focus-visible, .donate-section a:focus-visible { outline-color: var(--green-main); }
-        .faq-index a:focus-visible, .donate-section a:focus-visible { outline-color: var(--sun); }
-
-        /* Hero: editorial introduction beside a topic index */
-        .faq-hero { background: var(--green-mist); padding: 11.5rem 0 6rem; overflow: hidden; }
-        .faq-hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.6rem); font-weight: 750; letter-spacing: -0.025em; line-height: 1.02; margin: 0 0 1.4rem; }
-        .faq-hero .lead-copy { margin-bottom: 2rem; }
-        .faq-search label { display: block; font-family: var(--font-display); font-weight: 600; color: var(--green-deep); margin-bottom: 0.5rem; }
-        .faq-search-row { display: flex; gap: 0.6rem; flex-wrap: wrap; max-width: 34rem; }
-        .faq-search-field { position: relative; flex: 1 1 15rem; min-width: 0; }
-        .faq-search-field input { width: 100%; height: 3.2rem; padding: 0 3.2rem 0 1rem; border: 1px solid var(--green-main); border-radius: 3px; background: #fff; color: var(--dark); font-family: var(--font-body); font-size: 1rem; }
-        .faq-search-field input::placeholder { color: var(--text-muted); }
-        .faq-search-field input:focus { border-color: var(--green-deep); box-shadow: 0 0 0 3px rgba(64,145,108,0.2); outline: none; }
-        .faq-search-field input:focus-visible { outline: 3px solid var(--green-main); outline-offset: 2px; }
-        .faq-search-clear { position: absolute; right: 0.3rem; top: 50%; transform: translateY(-50%); width: 2.5rem; height: 2.5rem; border: 0; background: none; color: var(--green-mid); font-size: 1.4rem; line-height: 1; cursor: pointer; border-radius: 3px; transition: var(--transition); }
-        .faq-search-clear:hover, .faq-search-clear:focus-visible { color: var(--green-deep); background: var(--green-pale); }
-        .faq-search .btn { height: 3.2rem; padding: 0 1.4rem; }
-        .faq-result-status { margin: 0.9rem 0 0; font-size: 0.95rem; font-weight: 600; color: var(--green-mid); min-height: 1.6rem; }
-        .faq-noresult { margin-top: 1rem; max-width: 34rem; }
-        .faq-noresult p { margin: 0; }
-
-        .index-wrap { position: relative; isolation: isolate; }
-        .index-wrap::before { content: ""; position: absolute; z-index: -1; top: -1.5rem; right: -1.5rem; width: 62%; height: 70%; background: var(--green-pale); border-radius: 0 var(--leaf) 0 var(--leaf); }
-        .faq-index { background: var(--green-deep); color: #fff; padding: 2.5rem 2.25rem 2.75rem; border-radius: var(--leaf-sm) 0 var(--leaf-sm) 0; }
-        .faq-index h2 { color: #fff; font-size: 1.3rem; margin: 0 0 1rem; }
-        .faq-index ul { list-style: none; margin: 0; padding: 0; }
-        .faq-index a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; position: relative; padding: 0.55rem 0 0.55rem 1.9rem; color: rgba(255,255,255,0.93); text-decoration: none; line-height: 1.4; transition: var(--transition); }
-        .faq-index a::before { content: ""; position: absolute; left: 0; top: 0.95rem; width: 0.8rem; height: 0.8rem; background: var(--green-soft); border-radius: 0 100% 0 100%; transition: transform 0.3s ease, background-color 0.3s ease; }
-        .faq-index a:hover, .faq-index a:focus-visible { color: var(--green-light); }
-        .faq-index a:hover::before, .faq-index a:focus-visible::before { background: var(--sun); transform: rotate(90deg) scale(1.15); }
-        .idx-count { font-size: 0.85rem; color: rgba(255,255,255,0.6); flex: none; }
-
-        /* Toolbar above the questions */
-        .faq-toolbar { padding: 3.25rem 0 0; }
-        .faq-toolbar .container { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
-        .faq-toolbar p { margin: 0; font-weight: 600; color: var(--text-muted); font-size: 0.95rem; }
-        .faq-toggle-all { display: none; background: none; border: 0; padding: 0; font: inherit; cursor: pointer; }
-        .js .faq-toggle-all { display: inline; }
-        .faq-search { display: none; }
-        .js .faq-search { display: block; }
-
-        /* Categories: a heading column beside the questions */
-        .faq-cat { padding: 4.5rem 0; scroll-margin-top: 7rem; }
-        .faq-cat-alt { background: var(--green-mist); }
-        .cat-head { position: static; }
-        @media (min-width: 992px) { .cat-head { position: sticky; top: 9.5rem; } }
-        .cat-letter { display: inline-flex; align-items: center; justify-content: center; width: 2.9rem; height: 2.9rem; margin-bottom: 1.1rem; background: var(--green-deep); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; border-radius: 1rem 0 1rem 0; }
-        .faq-cat-alt .cat-letter { background: var(--green-mid); }
-        .cat-head h2 { font-size: clamp(1.7rem, 3vw, 2.35rem); margin: 0 0 0.8rem; }
-        .cat-head p { margin: 0; color: var(--text-muted); max-width: 22rem; font-size: 1rem; line-height: 1.6; }
-
-        /* Accordion */
-        .faq-list { border-top: 1px solid rgba(45,106,79,0.2); }
-        .faq-item { border-bottom: 1px solid rgba(45,106,79,0.2); scroll-margin-top: 9rem; }
-        .faq-q { margin: 0; font-size: inherit; letter-spacing: 0; }
-        .faq-trigger { display: flex; align-items: flex-start; justify-content: space-between; gap: 1.25rem; width: 100%; padding: 1.35rem 0; background: none; border: 0; text-align: left; cursor: pointer; font-family: var(--font-display); font-weight: 600; font-size: clamp(1.08rem, 1.6vw, 1.25rem); line-height: 1.3; letter-spacing: -0.01em; color: var(--dark); transition: var(--transition); }
-        .faq-trigger:hover { color: var(--green-mid); }
-        .faq-trigger[aria-expanded="true"] { color: var(--green-deep); }
-        .faq-trigger:focus-visible { outline: 3px solid var(--green-main); outline-offset: 2px; border-radius: 3px; }
-        .faq-icon { position: relative; flex: none; width: 2.1rem; height: 2.1rem; margin-top: -0.15rem; background: var(--green-pale); border-radius: 0.7rem 0 0.7rem 0; transition: background-color 0.25s ease; }
-        .faq-icon::before, .faq-icon::after { content: ""; position: absolute; left: 50%; top: 50%; width: 0.9rem; height: 2px; background: var(--green-deep); transform: translate(-50%, -50%); transition: transform 0.25s ease; }
-        .faq-icon::after { transform: translate(-50%, -50%) rotate(90deg); }
-        .faq-trigger[aria-expanded="true"] .faq-icon { background: var(--sun); }
-        .faq-trigger[aria-expanded="true"] .faq-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
-        .faq-trigger:hover .faq-icon { background: var(--green-light); }
-        .faq-trigger[aria-expanded="true"]:hover .faq-icon { background: var(--sun-bright); }
-        .faq-answer { max-width: 42rem; padding: 0 3.4rem 1.6rem 0; }
-        .faq-answer p { margin: 0 0 0.85rem; }
-        .faq-answer p:last-child { margin-bottom: 0; }
-        .faq-answer ul { list-style: none; margin: 0 0 0.9rem; padding: 0; }
-        .faq-answer li { position: relative; padding: 0.3rem 0 0.3rem 1.6rem; line-height: 1.6; }
-        .faq-answer li::before { content: ""; position: absolute; left: 0; top: 0.8rem; width: 0.7rem; height: 0.7rem; background: var(--green-main); border-radius: 0 100% 0 100%; }
-        .faq-answer strong { color: var(--green-deep); font-weight: 600; }
-        .faq-status { display: flex; align-items: center; gap: 0.6rem; font-weight: 600; font-size: 0.95rem; color: var(--green-mid); }
-        .faq-status::before { content: ""; width: 0.75rem; height: 0.75rem; background: var(--sun); border-radius: 0 100% 0 100%; flex: none; }
-
-        /* Closing section (uses the homepage donate-band colours) */
-        .faq-close { padding: 6rem 0; }
-        .faq-close h2 { color: #fff; font-size: clamp(2rem, 4.2vw, 3.4rem); margin: 0 0 1.1rem; }
-        .faq-close p { max-width: 30rem; }
-        .faq-close .contact-line { color: #fff; font-size: 1.05rem; margin-bottom: 0.8rem; }
-        .faq-close .contact-line i { color: var(--green-light); }
-        .faq-close .contact-line a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,0.4); text-underline-offset: 4px; }
-        .faq-close .contact-line a:hover, .faq-close .contact-line a:focus { color: var(--green-light); text-decoration-color: currentColor; }
-        .faq-close .btn-row { margin-top: 1.75rem; }
-
-        /* ===== NAV: eight items need the full menu to collapse until 1200px ===== */
-        @media (max-width: 1199.98px) { .navbar-collapse { max-height: calc(100vh - 110px); overflow-y: auto; } }
-        @media (min-width: 992px) and (max-width: 1199.98px) {
-            .navbar { padding: 0.4rem 1rem; }
-            .nav-link { padding: 0.6rem 1rem !important; }
-            .nav-link.nav-donate { display: inline-block; margin: 0.5rem 0 0.5rem 1rem; }
-            .navbar-logo-img { max-height: 80px; max-width: 320px; }
-        }
-        @media (min-width: 1200px) and (max-width: 1399.98px) {
-            .navbar-logo-img { max-height: 90px; max-width: 300px; }
-            .nav-link { padding: 1.5rem 0.6rem !important; font-size: 0.92rem; }
-            .nav-link.nav-donate { padding: 0.6rem 1.2rem !important; margin-left: 0.5rem; }
-        }
-
-        @media (max-width: 991.98px) {
-            .navbar { padding: 0.4rem 1rem; }
-            .nav-link { padding: 0.6rem 1rem !important; }
-            .nav-link.nav-donate { display: inline-block; margin: 0.5rem 0 0.5rem 1rem; }
-            .navbar-logo-img { max-height: 80px; max-width: 320px; }
-            .faq-hero { padding: 8.5rem 0 4.5rem; }
-            .faq-cat { padding: 3.25rem 0; }
-            .faq-close { padding: 4.75rem 0; }
-            .index-wrap { margin-top: 1rem; }
-        }
-        @media (max-width: 575.98px) {
-            .row { --bs-gutter-x: 1.5rem; }
-            .index-wrap::before { right: -0.75rem; }
-            .faq-index { padding: 2rem 1.5rem 2.25rem; }
-            .faq-answer { padding-right: 0; }
-            .btn-row .btn { flex: 1 1 auto; text-align: center; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            .faq-icon, .faq-icon::before, .faq-icon::after, .faq-index a::before { transition: none; }
-        }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
     </style>
 </head>
 
@@ -372,15 +236,6 @@
 
     <!-- Header / Navbar Start -->
     <header class="container-fluid fixed-top px-0">
-        <div class="top-bar d-none d-lg-block">
-            <div class="px-5 text-end">
-                <small>Follow us:</small>
-                <a class="ms-3" href="https://www.facebook.com/profile.php?id=61590070211326" aria-label="Leafspire on Facebook"><i class="fab fa-facebook-f"></i></a>
-                <a class="ms-3" href="https://x.com/Leafspire" aria-label="Leafspire on X"><i class="fab fa-twitter"></i></a>
-                <a class="ms-3" href="https://youtube.com/@leafspirefoundation?si=TQPvzIE116SsMQAR" aria-label="Leafspire on YouTube"><i class="fab fa-youtube"></i></a>
-                <a class="ms-3" href="https://www.instagram.com/leafspirefoundation/" aria-label="Leafspire on Instagram"><i class="fab fa-instagram"></i></a>
-            </div>
-        </div>
         <nav class="navbar navbar-expand-xl navbar-dark py-xl-0 px-xl-5" aria-label="Main navigation">
             <a href="index.html" class="navbar-brand ms-4 ms-xl-0 d-flex align-items-center">
                 <img src="img/newleaf.png" alt="Leafspire home" class="navbar-logo-img">
@@ -405,76 +260,49 @@
     <!-- Header / Navbar End -->
 
     <main id="main">
-
-        <!-- HERO Start -->
-        <section class="faq-hero" aria-labelledby="faq-heading">
+        <section class="band faq-band" aria-labelledby="faq-heading">
             <div class="container">
-                <div class="row g-5 align-items-center">
-                    <div class="col-lg-7">
+                <div class="wrap2">
+                    <div>
                         <h1 id="faq-heading">Frequently asked questions</h1>
-                        <p class="lead-copy">Answers about Leafspire, the youth-led social impact initiative rooted in Kenya: what we do, what is still being developed, and how you can take part. Where something is not yet available or confirmed, we say so.</p>
-
-                        <div class="faq-search">
-                            <form id="faqSearchForm" role="search" autocomplete="off">
-                                <label for="faqSearch">Search the questions</label>
-                                <div class="faq-search-row">
-                                    <div class="faq-search-field">
-                                        <input type="search" id="faqSearch" name="q" placeholder="Try &ldquo;volunteer&rdquo; or &ldquo;donate&rdquo;" aria-describedby="faqResultStatus">
-                                        <button type="button" class="faq-search-clear" id="faqClear" aria-label="Clear search" hidden>&times;</button>
-                                    </div>
-                                    <button type="submit" class="btn btn-primary">Show results</button>
-                                </div>
-                            </form>
-                            <p class="faq-result-status" id="faqResultStatus" role="status" aria-live="polite">40 questions in 9 topics</p>
-                            <div class="faq-noresult" id="faqNoResult" hidden>
-                                <p>Nothing matched. Try fewer or different words, or <a class="text-link" href="#contact-info">ask us directly</a>.</p>
-                            </div>
-                        </div>
+                        <p class="lede">Answers about Leafspire: what we do, what is still being developed, and how you can take part. Where something is not yet available or confirmed, we say so.</p>
                     </div>
-                    <div class="col-lg-5">
-                        <div class="index-wrap">
-                            <nav class="faq-index" aria-labelledby="index-heading">
-                                <h2 id="index-heading">Browse by topic</h2>
-                                <ul>
-<li><a href="#understanding"><span class="idx-name">Understanding Leafspire</span><span class="idx-count">6</span></a></li>
-<li><a href="#causes-approach"><span class="idx-name">Our Causes and Approach</span><span class="idx-count">4</span></a></li>
-<li><a href="#programmes"><span class="idx-name">Our Programmes</span><span class="idx-count">6</span></a></li>
-<li><a href="#getting-involved"><span class="idx-name">Young People, Volunteers and Participation</span><span class="idx-count">6</span></a></li>
-<li><a href="#supporting"><span class="idx-name">Supporting Leafspire</span><span class="idx-count">5</span></a></li>
-<li><a href="#merch"><span class="idx-name">Leafspire Merch</span><span class="idx-count">4</span></a></li>
-<li><a href="#leafquest"><span class="idx-name">LeafQuest and Digital Innovation</span><span class="idx-count">3</span></a></li>
-<li><a href="#safeguarding-privacy"><span class="idx-name">Safeguarding, Privacy and Accountability</span><span class="idx-count">3</span></a></li>
-<li><a href="#contact-info"><span class="idx-name">Contact and Further Information</span><span class="idx-count">3</span></a></li>
-                                </ul>
-                            </nav>
-                        </div>
+                    <div class="faq-search">
+                        <form id="faqSearchForm" role="search" autocomplete="off">
+                            <label for="faqSearch">Search the questions</label>
+                            <div class="faq-search-row">
+                                <div class="faq-search-field">
+                                    <input type="search" id="faqSearch" name="q" placeholder="Try &ldquo;volunteer&rdquo; or &ldquo;donate&rdquo;" aria-describedby="faqResultStatus">
+                                    <button type="button" class="faq-search-clear" id="faqClear" aria-label="Clear search" hidden>&times;</button>
+                                </div>
+                                <button type="submit" class="btn">Show results</button>
+                            </div>
+                        </form>
+                        <p class="faq-result-status" id="faqResultStatus" role="status" aria-live="polite">40 questions in 9 topics</p>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- HERO End -->
 
-        <!-- QUESTIONS Start -->
-        <div class="faq-toolbar" id="faq-list-start">
+        <section class="faq-body" id="faq-list-start">
             <div class="container">
-                <p>Select a question to read the answer.</p>
-                <button type="button" class="faq-toggle-all text-link" id="faqToggleAll" data-state="closed">Expand all questions</button>
-            </div>
-        </div>
-
-            <section class="faq-cat" id="understanding" aria-labelledby="h-understanding">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">A</span>
-                                <h2 id="h-understanding">Understanding Leafspire</h2>
-                                <p>Who we are, what our name and tagline mean, where we are based and our current legal status.</p>
-                            </div>
+                <div class="faq-layout">
+                    <nav class="faq-index" aria-labelledby="index-heading">
+                        <h2 id="index-heading">Browse by topic</h2>
+                        <ul><li><a href="#understanding"><span class="idx-name">Understanding Leafspire</span><span class="idx-count">6</span></a></li><li><a href="#causes-approach"><span class="idx-name">Our Causes and Approach</span><span class="idx-count">4</span></a></li><li><a href="#programmes"><span class="idx-name">Our Programmes</span><span class="idx-count">6</span></a></li><li><a href="#getting-involved"><span class="idx-name">Young People, Volunteers and Participation</span><span class="idx-count">6</span></a></li><li><a href="#supporting"><span class="idx-name">Supporting Leafspire</span><span class="idx-count">5</span></a></li><li><a href="#merch"><span class="idx-name">Leafspire Merch</span><span class="idx-count">4</span></a></li><li><a href="#leafquest"><span class="idx-name">LeafQuest and Digital Innovation</span><span class="idx-count">3</span></a></li><li><a href="#safeguarding-privacy"><span class="idx-name">Safeguarding, Privacy and Accountability</span><span class="idx-count">3</span></a></li><li><a href="#contact-info"><span class="idx-name">Contact and Further Information</span><span class="idx-count">3</span></a></li></ul>
+                    </nav>
+                    <div>
+                        <div class="faq-toolbar">
+                            <p>Select a question to read the answer.</p>
+                            <button type="button" class="faq-toggle-all text-link" id="faqToggleAll" data-state="closed">Expand all questions</button>
                         </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="what-is-leafspire">
+                        <div class="faq-noresult" id="faqNoResult" hidden>
+                            <p>Nothing matched. Try fewer or different words, or <a class="text-link" href="#ask-us">ask us directly</a>.</p>
+                        </div>
+                    <section class="faq-cat" id="understanding" aria-labelledby="h-understanding">
+                        <div class="cat-head"><h2 id="h-understanding">Understanding Leafspire</h2><p>Who we are, what our name and tagline mean, where we are based and our current legal status.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="what-is-leafspire">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-1" aria-expanded="false" aria-controls="a-1"><span class="faq-qtext">What is Leafspire?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-1"><div class="faq-answer"><p>Leafspire is a youth-led social impact initiative rooted in Kenya. We work with young people, schools and communities to turn what people learn into practical action close to home.</p>
 <p>Our work connects three areas: environmental sustainability and climate action, youth leadership and community participation, and community wellbeing and social connection. They are meant to support one another, not to run as separate projects.</p>
@@ -507,25 +335,12 @@
 <p>What we are is a youth-led initiative with a clear mission, building its work step by step. Our longer-term ambition is to grow into an international NGO, but that is a goal for the future and not our legal status today.</p>
 <p><a class="text-link" href="terms.html">Visit Legal &amp; Governance</a></p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat faq-cat-alt" id="causes-approach" aria-labelledby="h-causes-approach">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">B</span>
-                                <h2 id="h-causes-approach">Our Causes and Approach</h2>
-                                <p>The three areas we work in, why they belong together and which global goals they relate to.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="issues">
+                    </section>
+                    <section class="faq-cat" id="causes-approach" aria-labelledby="h-causes-approach">
+                        <div class="cat-head"><h2 id="h-causes-approach">Our Causes and Approach</h2><p>The three areas we work in, why they belong together and which global goals they relate to.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="issues">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-7" aria-expanded="false" aria-controls="a-7"><span class="faq-qtext">What issues does Leafspire work on?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-7"><div class="faq-answer"><p>Our work is organised around three interconnected areas:</p>
 <ul>
@@ -558,25 +373,12 @@
                                 <div class="faq-panel" id="a-10"><div class="faq-answer"><p>Leafspire is youth-led, which means young people are at the centre of how our work is shaped and carried out. It does not mean they work alone.</p>
 <p>Lasting community change involves schools, families, educators, community members and other stakeholders, and our approach is to work alongside them. Young people lead; the wider community takes part.</p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat" id="programmes" aria-labelledby="h-programmes">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">C</span>
-                                <h2 id="h-programmes">Our Programmes</h2>
-                                <p>The five programme directions we are developing, how far along they are and how they differ.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="programmes-list">
+                    </section>
+                    <section class="faq-cat" id="programmes" aria-labelledby="h-programmes">
+                        <div class="cat-head"><h2 id="h-programmes">Our Programmes</h2><p>The five programme directions we are developing, how far along they are and how they differ.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="programmes-list">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-11" aria-expanded="false" aria-controls="a-11"><span class="faq-qtext">What programmes does Leafspire have?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-11"><div class="faq-answer"><p>We are developing five programme directions:</p>
 <ul>
@@ -618,25 +420,12 @@
                                 <div class="faq-panel" id="a-16"><div class="faq-answer"><p>Schools, community groups and relevant organisations are welcome to get in touch to explore working together. An enquiry is the start of a conversation. It does not guarantee a partnership, funding or a particular activity, and what is possible depends on our capacity, resources and the needs involved.</p>
 <p>Please email <a class="text-link" href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a> or call <a class="text-link" href="tel:+254701114562">+254 701 114562</a>, and tell us a little about your school or group and what you have in mind.</p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat faq-cat-alt" id="getting-involved" aria-labelledby="h-getting-involved">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">D</span>
-                                <h2 id="h-getting-involved">Young People, Volunteers and Participation</h2>
-                                <p>Who can take part, whether you need experience and how to share an idea.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="who-can-get-involved">
+                    </section>
+                    <section class="faq-cat" id="getting-involved" aria-labelledby="h-getting-involved">
+                        <div class="cat-head"><h2 id="h-getting-involved">Young People, Volunteers and Participation</h2><p>Who can take part, whether you need experience and how to share an idea.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="who-can-get-involved">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-17" aria-expanded="false" aria-controls="a-17"><span class="faq-qtext">Who can get involved with Leafspire?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-17"><div class="faq-answer"><p>Young people and interested community members can explore ways to take part. What is available at any time depends on the nature of the activity and on our capacity, so the best first step is to tell us who you are and what interests you.</p>
 <p><a class="text-link" href="get-involved.html">See the ways to get involved</a></p></div></div>
@@ -666,25 +455,12 @@
                                 <div class="faq-panel" id="a-22"><div class="faq-answer"><p>There may be ways to take part: joining activities, helping with ideas and planning, or contributing skills such as communication, design, photography, research or technology.</p>
 <p>We do not currently advertise internships, paid roles, scholarships or professional placements, and none should be assumed. Any formal opportunities would be described on our <a class="text-link" href="get-involved.html">Get Involved</a> page.</p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat" id="supporting" aria-labelledby="h-supporting">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">E</span>
-                                <h2 id="h-supporting">Supporting Leafspire</h2>
-                                <p>Donations, how contributions are used, material gifts and organisational partnerships.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="how-support">
+                    </section>
+                    <section class="faq-cat" id="supporting" aria-labelledby="h-supporting">
+                        <div class="cat-head"><h2 id="h-supporting">Supporting Leafspire</h2><p>Donations, how contributions are used, material gifts and organisational partnerships.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="how-support">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-23" aria-expanded="false" aria-controls="a-23"><span class="faq-qtext">How can I support Leafspire?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-23"><div class="faq-answer"><p>There are several ways to help:</p>
 <ul>
@@ -715,25 +491,12 @@
                                 <div class="faq-panel" id="a-27"><div class="faq-answer"><p>Yes, enquiries are welcome from businesses and organisations interested in relevant collaboration, whether that relates to environmental action, youth leadership, community participation or wellbeing.</p>
 <p>We do not list existing partners on this page, and an enquiry does not commit either side to a formal agreement. Write to <a class="text-link" href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a> and tell us about your organisation and what you have in mind.</p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat faq-cat-alt" id="merch" aria-labelledby="h-merch">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">F</span>
-                                <h2 id="h-merch">Leafspire Merch</h2>
-                                <p>What the merchandise is for, where proceeds go and how to ask about an order.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="what-is-merch">
+                    </section>
+                    <section class="faq-cat" id="merch" aria-labelledby="h-merch">
+                        <div class="cat-head"><h2 id="h-merch">Leafspire Merch</h2><p>What the merchandise is for, where proceeds go and how to ask about an order.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="what-is-merch">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-28" aria-expanded="false" aria-controls="a-28"><span class="faq-qtext">What is Leafspire Merch?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-28"><div class="faq-answer"><p>Leafspire Merch is an additional way for people to show their support for our work, and it can help mobilise resources for our social impact activities.</p>
 <p>It is not intended to make Leafspire a clothing retailer or a profit-driven fashion business. The merchandise exists to support the mission.</p>
@@ -754,25 +517,12 @@
                                 <div class="faq-panel" id="a-31"><div class="faq-answer"><p>Start with the <a class="text-link" href="merch.html">Merch</a> page to see what is on offer, then contact us by email at <a class="text-link" href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a> or by phone on <a class="text-link" href="tel:+254701114562">+254 701 114562</a> to ask about an item or an order.</p>
 <p>Details such as availability, payment, delivery and returns are confirmed with you directly, so we have not listed them here.</p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat" id="leafquest" aria-labelledby="h-leafquest">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">G</span>
-                                <h2 id="h-leafquest">LeafQuest and Digital Innovation</h2>
-                                <p>What LeafQuest is, why it is not available yet and how to help shape it.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="what-is-leafquest">
+                    </section>
+                    <section class="faq-cat" id="leafquest" aria-labelledby="h-leafquest">
+                        <div class="cat-head"><h2 id="h-leafquest">LeafQuest and Digital Innovation</h2><p>What LeafQuest is, why it is not available yet and how to help shape it.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="what-is-leafquest">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-32" aria-expanded="false" aria-controls="a-32"><span class="faq-qtext">What is LeafQuest?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-32"><div class="faq-answer"><p class="faq-status">In development</p>
 <p>LeafQuest is a digital application we are developing to explore youth engagement, mental wellbeing and the Sustainable Development Goals. It is designed to encourage people to take part in activities and challenges linked to the goals.</p>
@@ -788,25 +538,12 @@
                                 <div class="faq-panel" id="a-34"><div class="faq-answer"><p>You can take part in our LeafQuest survey, which asks what people would like to see in the app. The answers help shape what we build.</p>
 <p>The survey is linked from the LeafQuest section of our <a class="text-link" href="index.html#leafquest">homepage</a>. If you cannot find it there, please email <a class="text-link" href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a> and we will point you to it.</p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat faq-cat-alt" id="safeguarding-privacy" aria-labelledby="h-safeguarding-privacy">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">H</span>
-                                <h2 id="h-safeguarding-privacy">Safeguarding, Privacy and Accountability</h2>
-                                <p>How we think about child safety, personal information and raising a concern.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="safeguarding">
+                    </section>
+                    <section class="faq-cat" id="safeguarding-privacy" aria-labelledby="h-safeguarding-privacy">
+                        <div class="cat-head"><h2 id="h-safeguarding-privacy">Safeguarding, Privacy and Accountability</h2><p>How we think about child safety, personal information and raising a concern.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="safeguarding">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-35" aria-expanded="false" aria-controls="a-35"><span class="faq-qtext">How does Leafspire approach child safeguarding?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-35"><div class="faq-answer"><p>Much of our work involves young people and schools, so protecting children and young people matters to us. That means treating safeguarding seriously, respecting personal boundaries and acting to prevent harm.</p>
 <p>We have not published a dedicated reporting line or named safeguarding officer on this website, and we do not claim any safeguarding certification. If you have a concern about a child’s safety, please contact us by email or phone. If a child is at immediate risk, contact local emergency services or the relevant child protection authorities straight away.</p>
@@ -822,25 +559,12 @@
                                 <div class="faq-panel" id="a-37"><div class="faq-answer"><p>Please contact us directly by email at <a class="text-link" href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a> or by phone on <a class="text-link" href="tel:+254701114562">+254 701 114562</a>. Tell us what happened, or what you would like us to know, and include contact details if you would like a reply.</p>
 <p>We do not operate a formal complaints platform or case-management system, and we cannot promise a fixed response time. We do take feedback seriously, and we would rather hear a concern than not hear it.</p></div></div>
                             </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="faq-cat" id="contact-info" aria-labelledby="h-contact-info">
-                <div class="container">
-                    <div class="row g-4 g-lg-5">
-                        <div class="col-lg-4">
-                            <div class="cat-head">
-                                <span class="cat-letter" aria-hidden="true">I</span>
-                                <h2 id="h-contact-info">Contact and Further Information</h2>
-                                <p>How to reach us and where to read more.</p>
-                            </div>
-                        </div>
-                        <div class="col-lg-8">
-                            <div class="faq-list">
-                            <div class="faq-item" id="contact">
+                    </section>
+                    <section class="faq-cat" id="contact-info" aria-labelledby="h-contact-info">
+                        <div class="cat-head"><h2 id="h-contact-info">Contact and Further Information</h2><p>How to reach us and where to read more.</p></div>
+                        <div class="faq-list">
+<div class="faq-item" id="contact">
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-38" aria-expanded="false" aria-controls="a-38"><span class="faq-qtext">How can I contact Leafspire?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-38"><div class="faq-answer"><p>Email: <a class="text-link" href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a></p>
 <p>Phone: <a class="text-link" href="tel:+254701114562">+254 701 114562</a></p>
@@ -863,34 +587,31 @@
                                 <h3 class="faq-q"><button type="button" class="faq-trigger" id="t-40" aria-expanded="false" aria-controls="a-40"><span class="faq-qtext">What if my question is not answered here?</span><span class="faq-icon" aria-hidden="true"></span></button></h3>
                                 <div class="faq-panel" id="a-40"><div class="faq-answer"><p>Please get in touch. Email <a class="text-link" href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a> or call <a class="text-link" href="tel:+254701114562">+254 701 114562</a>, and say what you would like to know. If we do not have an answer yet, we will say so.</p></div></div>
                             </div>
-                            </div>
                         </div>
+                    </section>
                     </div>
                 </div>
-            </section>
-        <!-- QUESTIONS End -->
+            </div>
+        </section>
 
-        <!-- CLOSING Start -->
-        <section class="donate-section faq-close" id="contact" aria-labelledby="close-heading">
+        <section class="ask" id="ask-us" aria-labelledby="close-heading">
             <div class="container">
-                <div class="row g-5 align-items-center">
-                    <div class="col-lg-6">
+                <div class="row2">
+                    <div>
                         <h2 id="close-heading">Still have a question? Ask us directly</h2>
-                        <p class="mb-0">Send an email or call, and tell us a little about what you would like to know. If we do not have an answer yet, we will tell you so.</p>
+                        <p>Send an email or call, and tell us a little about what you would like to know. If we do not have an answer yet, we will tell you so.</p>
                     </div>
-                    <div class="col-lg-5 offset-lg-1">
+                    <div>
                         <p class="contact-line"><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:leafspirefoundation@gmail.com">leafspirefoundation@gmail.com</a></p>
                         <p class="contact-line"><i class="fa fa-phone" aria-hidden="true"></i><a href="tel:+254701114562">+254 701 114562</a></p>
-                        <div class="btn-row">
-                            <a class="btn btn-sun" href="mailto:leafspirefoundation@gmail.com">Email Leafspire</a>
-                            <a class="btn btn-outline-light" href="contact.html">Contact Page</a>
+                        <div class="btns">
+                            <a class="btn-forest" href="mailto:leafspirefoundation@gmail.com">Email Leafspire</a>
+                            <a class="btn-line" href="contact.html">Contact Page</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <!-- CLOSING End -->
-
     </main>
 
     <!-- Footer Start -->
@@ -902,7 +623,6 @@
                     <a class="footer-logo-link" href="index.html">
                         <img class="footer-logo" src="img/oh1.png" alt="Leafspire logo">
                     </a>
-                    <p class="footer-tagline">Growing People. Greening Communities.</p>
                     <div class="footer-social">
                         <a href="https://x.com/Leafspire" aria-label="Leafspire on X"><i class="fab fa-twitter"></i></a>
                         <a href="https://www.facebook.com/profile.php?id=61590070211326" aria-label="Leafspire on Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -928,7 +648,7 @@
                         <li><a href="blog.html">Blog</a></li>
                         <li><a href="reports.html">Reports</a></li>
                         <li><a href="merch.html">Merch</a></li>
-                        <li><a href="faqs.html" aria-current="page">FAQs</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
                         <li><a href="terms.html">Legal &amp; Governance</a></li>
                     </ul>
                 </div>
@@ -974,6 +694,7 @@
     <!-- Back to Top -->
     <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
 
+    
     <!-- JavaScript Libraries (unchanged) -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -984,13 +705,21 @@
     <script src="lib/parallax/parallax.min.js"></script>
     <script src="js/main.js"></script>
 
+    
     <script>
-        /* ===== BACK TO TOP ===== */
-        window.addEventListener('scroll', function () {
-            var btn = document.querySelector('.back-to-top');
-            if (!btn) return;
-            btn.style.display = window.scrollY > 300 ? 'flex' : 'none';
-        });
+        /* ===== NAV: transparent over the hero, frosted glass once scrolled ===== */
+        (function () {
+            var header = document.querySelector('header.fixed-top');
+            if (!header) return;
+            function update() { header.classList.toggle('is-scrolled', window.scrollY > 24); }
+            update();
+            window.addEventListener('scroll', update, { passive: true });
+            var menu = document.getElementById('navbarCollapse');
+            if (menu) {
+                menu.addEventListener('show.bs.collapse', function () { header.classList.add('menu-open'); });
+                menu.addEventListener('hidden.bs.collapse', function () { header.classList.remove('menu-open'); });
+            }
+        })();
 
         /* ===== FAQ: accordion, search, expand all ===== */
         (function () {
@@ -1088,6 +817,32 @@
             filter();
             openFromHash();
         })();
+
+        /* ===== FAQ: highlight the topic being read (progressive enhancement) ===== */
+        (function () {
+            if (!('IntersectionObserver' in window)) return;
+            var links = [].slice.call(document.querySelectorAll('.faq-index a'));
+            var map = {};
+            links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (e.isIntersecting && map[e.target.id]) {
+                        links.forEach(function (a) { a.removeAttribute('aria-current'); });
+                        map[e.target.id].setAttribute('aria-current', 'true');
+                    }
+                });
+            }, { rootMargin: '-20% 0px -70% 0px' });
+            [].slice.call(document.querySelectorAll('.faq-cat')).forEach(function (c) { io.observe(c); });
+        })();
+
+        /* ===== BACK TO TOP ===== */
+        window.addEventListener('scroll', function () {
+            var btn = document.querySelector('.back-to-top');
+            if (!btn) return;
+            btn.style.display = window.scrollY > 300 ? 'flex' : 'none';
+        });
+
+        
         /* ===== NEWSLETTER SUBSCRIPTION (unchanged) ===== */
         var form = document.getElementById("subscribeForm");
         var popup = document.getElementById("leafspirePopup");
